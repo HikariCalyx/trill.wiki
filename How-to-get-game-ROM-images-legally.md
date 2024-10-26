@@ -3,7 +3,7 @@ Since Valve doesn't provide either Steam or SteamCMD on Linux ARM platforms, it'
 The easiest way of getting game ROM images legally is, extract from Mega Man Battle Network Legacy Collection copy you purchased on Steam or Nintendo Switch (must be homebrew enabled). However, getting ROM image for _Rockman EXE 4.5 - Real Operation_ requires you to dump your legally owned game cartridge, which is not covered here.
 
 ## Extract from Steam copy
-1. On a platform that supported by Steam, [buy and download this game.](https://store.steampowered.com/sub/821963/)
+1. On a platform that supported by Steam, [buy and download this game.](https://store.steampowered.com/sub/821963/) If you're not using Windows, you may need to enable Proton in game preferences to allow the game being downloaded.
 2. Browse to where you have game downloaded. We assume you're using Windows, by default it should be placed at following directories:
 
 ```
