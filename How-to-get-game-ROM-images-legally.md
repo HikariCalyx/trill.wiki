@@ -30,16 +30,16 @@ For extracting Battle Network 1-3 ROM, please use 7-Zip or it's fork ([we recomm
 |--------------|--------------------------|---------------------------------------------------------|
 | exe4.dat     | exe4/rom.srl             | Rockman EXE 4 - Tournament Red Sun (Japanese)           |
 | exe4.dat     | exe4/rom_e.srl           | Mega Man Battle Network 4 Red Sun (English US)          |
-| exe4b.dat    | exe4/rom_b.srl           | Rockman EXE 4 - Tournament Blue Moon (Japanese)         |
-| exe4b.dat    | exe4/rom_b_e.srl         | Mega Man Battle Network 4 Blue Moon (English US)        |
+| exe4b.dat    | exe4b/rom_b.srl          | Rockman EXE 4 - Tournament Blue Moon (Japanese)         |
+| exe4b.dat    | exe4b/rom_b_e.srl        | Mega Man Battle Network 4 Blue Moon (English US)        |
 | exe5.dat     | exe5/rom.srl             | Rockman EXE 5 - Team of Blues (Japanese)                |
 | exe5.dat     | exe5/rom_e.srl           | Mega Man Battle Network 5 - Team Protoman (English US)  |
 | exe5k.dat    | exe5k/rom_k.srl          | Rockman EXE 5 - Team of Colonel (Japanese)              |
 | exe5k.dat    | exe5k/rom_k_e.srl        | Mega Man Battle Network 5 - Team Colonel (English US)   |
 | exe6.dat     | exe6/rom.srl             | Rockman EXE 6 - Dennoujuu Greiga (Japanese)             |
 | exe6.dat     | exe6/rom_e.srl           | Mega Man Battle Network 6 - Cybeast Gregar (English US) |
-| exe6f.dat    | exe6/rom_f.srl           | Rockman EXE 6 - Dennoujuu Faltzer (Japanese)            |
-| exe6f.dat    | exe6/rom_f_e.srl         | Mega Man Battle Network 6 - Cybeast Falzar (English US) |
+| exe6f.dat    | exe6f/rom_f.srl          | Rockman EXE 6 - Dennoujuu Faltzer (Japanese)            |
+| exe6f.dat    | exe6f/rom_f_e.srl        | Mega Man Battle Network 6 - Cybeast Falzar (English US) |
 
 3. Copy your extracted ROM images to Tango user directory, by default it should be:
 ```
@@ -47,3 +47,51 @@ For extracting Battle Network 1-3 ROM, please use 7-Zip or it's fork ([we recomm
 ```
 
 4. Now enjoy the NetBattle.
+
+## Extract from Nintendo Switch copy
+For this you must use a homebrew-enabled Nintendo Switch, i.e. the Switch needs to have [Hekate](https://github.com/CTCaer/hekate) and [Atmosphere](https://github.com/Atmosphere-NX/Atmosphere/). How to enable homebrew on Nintendo Switch is not covered here.
+
+> Don't worry, doing this WILL NOT get your Nintendo Switch banned. 
+
+1. If you're using eShop digital download, make sure the game is already purchased and downloaded on your homebrew-enabled Nintendo Switch. If you're using physical cartridge copy, please insert it to your homebrew-enabled Nintendo Switch.
+2. Download [JKSV](https://github.com/J-D-K/JKSV/releases/latest) and copy JKSV.nro into "switch" folder of SD card.
+3. Please use title takeover mode to open either Volume 1 or Volume 2. By default you should open the game, and hold [RB] button before loading screen appears.
+4. Homebrew menu should appear right after loading screen ends. You can now release [RB] button and open JKSV here.
+5. Scroll down and choose "Extras" - "Mount Process RomFS".
+6. Scroll down to folders listed below, enter it, find the file you'd like to extract, press [X] button then choose "Copy to SDMC", and confirm copy. To rename files you have copied to your SD card, press [RT] button, browse to the file you have extracted, then press [X] button and choose "Rename" here.
+
+### Volume 1
+| RomFS Folder Name  | File You need to extract | Which Game                                              |
+|--------------------|--------------------------|---------------------------------------------------------|
+| exe1               | rom.srl                  | Battle Network Rockman EXE (Japanese)                   |
+| exe1               | rom_e.srl                | Mega Man Battle Network (English US)                    |
+| exe2j              | rom.srl                  | Battle Network Rockman EXE 2 (Japanese)                 |
+| exe2j              | rom_e.srl                | Mega Man Battle Network 2 (English US)                  |
+| exe3               | rom.srl                  | Battle Network Rockman EXE 3 (Japanese)                 |
+| exe3               | rom_e.srl                | Mega Man Battle Network 3 - White Version (English US)  |
+| exe3b              | rom_b.srl                | Battle Network Rockman EXE 3 Black (Japanese)           |
+| exe3b              | rom_b_e.srl              | Mega Man Battle Network 3 - Blue Version (English US)   |
+
+### Volume 2
+| RomFS Folder Name  | File You need to extract | Which Game                                              |
+|--------------------|--------------------------|---------------------------------------------------------|
+| exe4               | rom.srl                  | Rockman EXE 4 - Tournament Red Sun (Japanese)           |
+| exe4               | rom_e.srl                | Mega Man Battle Network 4 Red Sun (English US)          |
+| exe4b              | rom_b.srl                | Rockman EXE 4 - Tournament Blue Moon (Japanese)         |
+| exe4b              | rom_b_e.srl              | Mega Man Battle Network 4 Blue Moon (English US)        |
+| exe5               | rom.srl                  | Rockman EXE 5 - Team of Blues (Japanese)                |
+| exe5               | rom_e.srl                | Mega Man Battle Network 5 - Team Protoman (English US)  |
+| exe5k              | rom_k.srl                | Rockman EXE 5 - Team of Colonel (Japanese)              |
+| exe5k              | rom_k_e.srl              | Mega Man Battle Network 5 - Team Colonel (English US)   |
+| exe6               | rom.srl                  | Rockman EXE 6 - Dennoujuu Greiga (Japanese)             |
+| exe6               | rom_e.srl                | Mega Man Battle Network 6 - Cybeast Gregar (English US) |
+| exe6f              | rom_f.srl                | Rockman EXE 6 - Dennoujuu Faltzer (Japanese)            |
+| exe6f              | rom_f_e.srl              | Mega Man Battle Network 6 - Cybeast Falzar (English US) |
+
+7. To change to another volume, you can press [Home] button then [X] to close the entire JKSV, and repeat Step 3-6.
+8. Copy your extracted ROM images to Tango user directory, by default it should be:
+```
+~/Documents/Tango/roms/
+```
+
+9. Now enjoy the NetBattle.
