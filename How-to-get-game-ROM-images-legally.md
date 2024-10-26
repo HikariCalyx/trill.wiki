@@ -53,7 +53,7 @@ For this you must use a homebrew-enabled Nintendo Switch, i.e. the Switch needs 
 
 > Don't worry, doing this WILL NOT get your Nintendo Switch banned. 
 
-1. If you're using eShop digital download, make sure the game is already purchased and downloaded on your homebrew-enabled Nintendo Switch. If you're using physical cartridge copy, please insert it to your homebrew-enabled Nintendo Switch.
+1. If you're using eShop digital download, make sure the game is already purchased and downloaded on your homebrew-enabled Nintendo Switch. If you're using physical cartridge copy, please insert it to your homebrew-enabled Nintendo Switch. Using game copies obtained from sources other than forementioned sources are considered piracy.
 2. Download [JKSV](https://github.com/J-D-K/JKSV/releases/latest) and copy JKSV.nro into "switch" folder of SD card.
 3. Please use title takeover mode to open either Volume 1 or Volume 2. By default you should open the game, and hold [RB] button before loading screen appears.
 4. Homebrew menu should appear right after loading screen ends. You can now release [RB] button and open JKSV here.
