@@ -2,7 +2,9 @@
 
 - Raspberry Pi 2 Model B (BCM2836): use ARMv7 build
 - Raspberry Pi 3 Model B/B+ (BCM2837): use ARMv7 build
+    - This includes CM3.
 - Raspberry Pi 4 series (BCM2711)
+    - Note, this includes CM4 and Raspberry Pi 400.
     - 1GB RAM variant: use ARMv7 build
     - 2GB, 4GB, 8GB RAM variant: use aarch64 build
 * Raspberry Pi 5 series (BCM2712): use aarch64 build
