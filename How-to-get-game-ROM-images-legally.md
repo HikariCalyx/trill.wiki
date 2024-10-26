@@ -1,0 +1,49 @@
+Since Valve doesn't provide either Steam or SteamCMD on Linux ARM platforms, it's difficult to download Mega Man Battle Network Legacy Collection on these platforms from Steam directly. Instead, you have to extract ROM images from legally purchased game.
+
+The easiest way of getting game ROM images legally is, extract from Mega Man Battle Network Legacy Collection copy you purchased on Steam or Nintendo Switch (must be homebrew enabled). However, getting ROM image for _Rockman EXE 4.5 - Real Operation_ requires you to dump your legally owned game cartridge, which is not covered here.
+
+## Extract from Steam copy
+1. [Buy and download this game from Steam.](https://store.steampowered.com/sub/821963/)
+2. Browse to where you have game downloaded. We assume you're using Windows, by default it should be placed at following directories:
+
+```
+C:\Program Files (x86)\Steam\steamapps\common\MegaMan_BattleNetwork_LegacyCollection_Vol1
+C:\Program Files (x86)\Steam\steamapps\common\MegaMan_BattleNetwork_LegacyCollection_Vol2
+```
+
+For extracting Battle Network 1-3 ROM, please use 7-Zip or it's fork ([we recommend NanaZip](https://apps.microsoft.com/detail/9n8g7tscl18r)) to open following dat files (located at exe\data) for getting ROM images. You may need to rename these SRL files.
+
+### Volume 1
+| Archive Name | File You need to extract | Which Game                                              |
+|--------------|--------------------------|---------------------------------------------------------|
+| exe1.dat     | exe1/rom.srl             | Battle Network Rockman EXE (Japanese)                   |
+| exe1.dat     | exe1/rom_e.srl           | Mega Man Battle Network (English US)                    |
+| exe2j.dat    | exe2/rom.srl             | Battle Network Rockman EXE 2 (Japanese)                 |
+| exe2j.dat    | exe2/rom_e.srl           | Mega Man Battle Network 2 (English US)                  |
+| exe3.dat     | exe3/rom.srl             | Battle Network Rockman EXE 3 (Japanese)                 |
+| exe3.dat     | exe3/rom_e.srl           | Mega Man Battle Network 3 - White Version (English US)  |
+| exe3b.dat    | exe3/rom_b.srl           | Battle Network Rockman EXE 3 Black (Japanese)           |
+| exe3b.dat    | exe3/rom_b_e.srl         | Mega Man Battle Network 3 - Blue Version (English US)   |
+
+### Volume 2
+| Archive Name | File You need to extract | Which Game                                              |
+|--------------|--------------------------|---------------------------------------------------------|
+| exe4.dat     | exe4/rom.srl             | Rockman EXE 4 - Tournament Red Sun (Japanese)           |
+| exe4.dat     | exe4/rom_e.srl           | Mega Man Battle Network 4 Red Sun (English US)          |
+| exe4b.dat    | exe4/rom_b.srl           | Rockman EXE 4 - Tournament Blue Moon (Japanese)         |
+| exe4b.dat    | exe4/rom_b_e.srl         | Mega Man Battle Network 4 Blue Moon (English US)        |
+| exe5.dat     | exe5/rom.srl             | Rockman EXE 5 - Team of Blues (Japanese)                |
+| exe5.dat     | exe5/rom_e.srl           | Mega Man Battle Network 5 - Team Protoman (English US)  |
+| exe5k.dat    | exe5k/rom_k.srl          | Rockman EXE 5 - Team of Colonel (Japanese)              |
+| exe5k.dat    | exe5k/rom_k_e.srl        | Mega Man Battle Network 5 - Team Colonel (English US)   |
+| exe6.dat     | exe6/rom.srl             | Rockman EXE 6 - Dennoujuu Greiga (Japanese)             |
+| exe6.dat     | exe6/rom_e.srl           | Mega Man Battle Network 6 - Cybeast Gregar (English US) |
+| exe6f.dat    | exe6/rom_f.srl           | Rockman EXE 6 - Dennoujuu Faltzer (Japanese)            |
+| exe6f.dat    | exe6/rom_f_e.srl         | Mega Man Battle Network 6 - Cybeast Falzar (English US) |
+
+3. Copy your extracted ROM images to Tango user directory, by default it should be:
+```
+~/Documents/Tango/roms/
+```
+
+4. Now enjoy the NetBattle.
