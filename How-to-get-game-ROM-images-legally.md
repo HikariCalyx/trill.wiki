@@ -11,7 +11,7 @@ C:\Program Files (x86)\Steam\steamapps\common\MegaMan_BattleNetwork_LegacyCollec
 C:\Program Files (x86)\Steam\steamapps\common\MegaMan_BattleNetwork_LegacyCollection_Vol2
 ```
 
-For extracting Battle Network 1-3 ROM, please use 7-Zip or it's fork ([we recommend NanaZip](https://apps.microsoft.com/detail/9n8g7tscl18r)) to open following dat files (located at exe\data) for getting ROM images. You may need to rename these SRL files.
+For extracting ROM images, please use 7-Zip or it's fork ([we recommend NanaZip](https://apps.microsoft.com/detail/9n8g7tscl18r)) to open following dat files (located at exe\data in respective Volume installation directory) for getting ROM images. You may need to rename these SRL files.
 
 ### Volume 1
 | Archive Name | File You need to extract | Which Game                                              |
