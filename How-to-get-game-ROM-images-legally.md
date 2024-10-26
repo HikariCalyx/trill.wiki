@@ -58,7 +58,7 @@ For this you must use a homebrew-enabled Nintendo Switch, i.e. the Switch needs 
 3. Please use title takeover mode to open either Volume 1 or Volume 2. By default you should open the game, and hold [RB] button before loading screen appears.
 4. Homebrew menu should appear right after loading screen ends. You can now release [RB] button and open JKSV here.
 5. Scroll down and choose "Extras" - "Mount Process RomFS".
-6. Scroll down to folders listed below, enter it, find the file you'd like to extract, press [X] button then choose "Copy to SDMC", and confirm copy. To rename files you have copied to your SD card, press [RT] button, browse to the file you have extracted, then press [X] button and choose "Rename" here.
+6. Scroll down to folders listed below, enter it, find the file you'd like to extract, press [X] button then choose "Copy to SDMC", and confirm copy. To rename files you have copied to your SD card, press [RT] button, browse to the file you have extracted, then press [X] button and choose "Rename" here. You can switch back to RomFS by pressing [LT] button.
 
 ### Volume 1
 | RomFS Folder Name  | File You need to extract | Which Game                                              |
