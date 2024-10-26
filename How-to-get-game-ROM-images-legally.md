@@ -3,7 +3,7 @@ Since Valve doesn't provide either Steam or SteamCMD on Linux ARM platforms, it'
 The easiest way of getting game ROM images legally is, extract from Mega Man Battle Network Legacy Collection copy you purchased on Steam. However, getting ROM image for _Rockman EXE 4.5 - Real Operation_ requires you to dump your legally owned game cartridge, which is not covered here.
 
 ## Extract from Steam copy
-1. On a platform that supported by Steam, [buy and download this game.](https://store.steampowered.com/sub/821963/) If you're not using Windows, you may need to enable Proton in game preferences to allow the game being downloaded.
+1. On a platform that supported by Steam, [buy and download this game.](https://store.steampowered.com/sub/821963/) If you're not using Windows, you may need to enable Proton in game preferences to allow the game being downloaded. 
 2. Browse to where you have game downloaded. We assume you're using Windows, by default it should be placed at following directories:
 
 ```
@@ -53,7 +53,7 @@ For this you must use a homebrew-enabled Nintendo Switch, i.e. the Switch needs 
 
 > Don't worry, doing this WILL NOT get your Nintendo Switch banned. 
 
-1. If you're using eShop digital download, make sure the game is already purchased and downloaded on your homebrew-enabled Nintendo Switch. If you're using physical cartridge copy, please insert it to your homebrew-enabled Nintendo Switch. Using game copies obtained from sources other than forementioned sources are considered piracy.
+1. If you're using eShop digital download, make sure the game is already purchased and downloaded on your homebrew-enabled Nintendo Switch. If you're using physical cartridge copy, please insert it to your homebrew-enabled Nintendo Switch. Using game copies obtained from sources other than forementioned sources are considered piracy, which is not condoned by Tango.
 2. Download [JKSV](https://github.com/J-D-K/JKSV/releases/latest) and copy JKSV.nro into "switch" folder of SD card.
 3. Please use title takeover mode to open either Volume 1 or Volume 2. By default you should open the game, and hold [RB] button before loading screen appears.
 4. Homebrew menu should appear right after loading screen ends. You can now release [RB] button and open JKSV here.
