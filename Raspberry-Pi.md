@@ -1,8 +1,30 @@
 ## Supported Models
 
-* Raspberry Pi 2 Model B (BCM2836, 1GB RAM): use ARMv7 build
-* Raspberry Pi 3 Model B/B+ (BCM2837, 1GB RAM): use ARMv7 build
-* Raspberry Pi 4 series (BCM2711)
-** 1GB RAM variant: use ARMv7 build
-** 2GB, 4GB, 8GB variant: use aarch64 build
+- Raspberry Pi 2 Model B (BCM2836): use ARMv7 build
+- Raspberry Pi 3 Model B/B+ (BCM2837): use ARMv7 build
+- Raspberry Pi 4 series (BCM2711)
+    - 1GB RAM variant: use ARMv7 build
+    - 2GB, 4GB, 8GB RAM variant: use aarch64 build
 * Raspberry Pi 5 series (BCM2712): use aarch64 build
+
+Other unlisted models are unsupported, including Raspberry Pi 1 series (BCM2835), Raspberry Pi Zero (BCM2835), Zero 2 (BCM2837).
+
+## Operating system
+
+[Raspberry Pi OS](https://www.raspberrypi.com/software/operating-systems/) is guaranteed to work. For devices that recommends ARMv7 build, you should use 32-bit OS. For devices that recommends aarch64 build, you should use 64-bit OS.
+
+## Download and Install Tango
+1. Please install libfuse2 with following command. It's not installed on Raspberry Pi OS by default.
+```bash
+sudo apt-get install libfuse2
+```
+
+2. Download Tango ARM64 AppImage here according to the architecture of Raspberry Pi OS you have installed.
+https://github.com/HikariCalyx/tango/releases/tag/v4.1.5-rpi_arm64
+
+3. Take the aarch64 build for example, please grant execute permission with following command:
+```bash
+chmod +x /path/to/tango-aarch64-linux.AppImage
+```
+
+4. Now you can run Tango AppImage and enjoy. [For getting game ROM images, please see here.](https://github.com/HikariCalyx/tango/wiki/How-to-get-game-ROM-images-legally)
