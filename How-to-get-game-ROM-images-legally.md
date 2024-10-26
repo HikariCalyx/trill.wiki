@@ -49,7 +49,7 @@ For extracting Battle Network 1-3 ROM, please use 7-Zip or it's fork ([we recomm
 4. Now enjoy the NetBattle.
 
 ## Extract from Nintendo Switch copy
-For this you must use a homebrew-enabled Nintendo Switch, i.e. the Switch needs to have [Hekate](https://github.com/CTCaer/hekate) and [Atmosphere](https://github.com/Atmosphere-NX/Atmosphere/). How to enable homebrew on Nintendo Switch is not covered here.
+For this you must use a homebrew-enabled Nintendo Switch, i.e. the Switch needs to have [Atmosphere](https://github.com/Atmosphere-NX/Atmosphere/) SysMMC CFW running. How to enable homebrew on Nintendo Switch is not covered here.
 
 > Don't worry, doing this WILL NOT get your Nintendo Switch banned. 
 
