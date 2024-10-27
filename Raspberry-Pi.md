@@ -12,7 +12,7 @@
 
 Other unlisted models are unsupported, including Raspberry Pi 1 series (BCM2835), Raspberry Pi Zero (BCM2835), Zero 2 (BCM2837).
 
-Technically, ARM-based Chromebooks and "open source" handhelds from brands like Anbernic, MiYoo that can get Linux installed (natively, not Crostini) can also use them.
+Technically, ARM-based Chromebooks, Microsoft Surface RT and "open source" handheld gaming consoles from brands like Anbernic, MiYoo that can get Linux installed (natively, not Crostini) can also use them.
 There's no guarantee of running them on proot based Linux distro on Android devices.
 
 ## Operating system
