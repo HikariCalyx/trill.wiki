@@ -8,9 +8,8 @@
     - 1GB RAM variant: use ARMv7 build
     - 2GB, 4GB, 8GB RAM variant: use aarch64 build
 * Raspberry Pi 5 series (BCM2712): use aarch64 build
-* Any 32-bit x86 platforms that could run Raspberry Pi Desktop, with at least 1GB RAM.
 
-Having at least 2GB RAM is strongly recommended.
+Having at least 2GB RAM is strongly recommended to prevent frequent memory swaps.
 
 Other unlisted Raspberry Pi models are unsupported, including Raspberry Pi 1 series (BCM2835), Raspberry Pi Zero (BCM2835), Zero 2 (BCM2837).
 
