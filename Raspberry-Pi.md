@@ -32,7 +32,7 @@ sudo apt-get install libfuse2
 ```
 
 2. Download Tango AppImage here according to the architecture of Raspberry Pi OS you have installed.
-https://github.com/HikariCalyx/tango/releases/tag/v4.1.5-rpi_arm64
+https://github.com/HikariCalyx/tango/releases/latest
 
 3. Take the aarch64 build for example, please grant execute permission with following command:
 ```bash
