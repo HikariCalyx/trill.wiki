@@ -12,6 +12,9 @@
 
 Other unlisted models are unsupported, including Raspberry Pi 1 series (BCM2835), Raspberry Pi Zero (BCM2835), Zero 2 (BCM2837).
 
+Technically, ARM-based Chromebooks and "open source" handhelds from brands like Anbernic, MiYoo that can get Linux installed (natively, not Crostini) can also use them.
+There's no guarantee of running them on proot based Linux distro on Android devices.
+
 ## Operating system
 
 [Raspberry Pi OS](https://www.raspberrypi.com/software/operating-systems/) is guaranteed to work. For devices that recommends ARMv7 build, you should use 32-bit OS. For devices that recommends aarch64 build, you should use 64-bit OS.
