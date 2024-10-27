@@ -16,6 +16,15 @@ Other unlisted models are unsupported, including Raspberry Pi 1 series (BCM2835)
 
 [Raspberry Pi OS](https://www.raspberrypi.com/software/operating-systems/) is guaranteed to work. For devices that recommends ARMv7 build, you should use 32-bit OS. For devices that recommends aarch64 build, you should use 64-bit OS.
 
+## Configure swapfile on 1GB RAM devices
+To prevent OoM issue, you should create and enable a swapfile with following commands:
+```
+sudo fallocate -l 512M ./swapfile
+sudo chmod 0600 ./swapfile
+sudo mkswap ./swapfile
+sudo swapon ./swapfile
+```
+
 ## Download and Install Tango
 1. Please install libfuse2 with following command. It's not installed on Raspberry Pi OS by default.
 ```bash
