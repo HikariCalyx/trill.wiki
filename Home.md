@@ -5,5 +5,6 @@ This fork mainly focuses on platforms that unsupported by official. Due to some 
 For now, I have tested this unofficial fork on following devices:
 1. [[Nintendo Switch]] (homebrew enabled)
 2. [[Raspberry Pi]] (actually, Raspberry Pi 400)
+3. [[32-bit x86 PC]]
 
 You can click on links above to get started.
