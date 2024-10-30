@@ -13,7 +13,7 @@ You don't really need to use Windows 10 for this usage. On many Atom Netbooks an
 
 ## Get Started
 1. Please download and install Tango from here:
-https://github.com/HikariCalyx/tango/releases/tag/v4.1.5-win32
+https://github.com/HikariCalyx/tango/releases/tag/v4.1.5-win32_r2
 
 1. Follow this procedure to get game ROM images:
 https://github.com/HikariCalyx/tango/wiki/How-to-get-game-ROM-images-legally
