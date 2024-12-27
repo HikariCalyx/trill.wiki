@@ -14,5 +14,5 @@ Tango installation is pretty straightforward. Just [download the "tango-aarch64-
 
 ## Known issues
 These issues are specific to Nintendo Switch 2017 Erista variant. We're not sure if they can be reproduced on Mariko variants.
-- Making Tango running on fullscreen will cause Tango becoming unresponsive. To revert it, tap "Fullscreen" checkbox again.
+~~- Making Tango running on fullscreen will cause Tango becoming unresponsive. To revert it, tap "Fullscreen" checkbox again. ~~Doesn't exist in Kubuntu 24.04 build
 - The framerate is significantly lower than [[Raspberry Pi]], but still playable.
