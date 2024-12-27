@@ -6,5 +6,6 @@ For now, I have tested this unofficial fork on following devices:
 1. [[Nintendo Switch]] (homebrew enabled)
 2. [[Raspberry Pi]] (actually, Raspberry Pi 400)
 3. [[32-bit x86 PC]]
+4. [[Anbernic H700 series]] (e.g. RG35XX SP, RG34XX)
 
 You can click on links above to get started.
