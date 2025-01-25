@@ -1,0 +1,80 @@
+## Introduction
+Anbernic released many Allwinner H700 based handheld consoles, some of them mimics design of original GBA hardware, most notably RG35XX SP and RG34XX. The stock OS is actually Ubuntu 22.04.
+
+## Tested Models
+- Anbernic RG35XX SP
+- Anbernic RG34XX
+
+## Getting Started
+Currently you have to prepare an external keyboard and mouse (can be connected via either Bluetooth or USB-C) for better operation, since Tango is not optimized for handheld consoles without touch screen.
+
+1. Please enable SSH on these handheld consoles. We recommend you use this individual OS image.
+https://github.com/cbepx-me/Anbernic-H700-RG-xx-StockOS-Modification/releases/latest
+
+1. Connect your handheld console to Wi-Fi, and change the lock screen timeout to never (important).
+
+1. Connect to your console with SSH:
+```
+# Assuming IP address of your console is 192.168.5.207
+# Password is root
+ssh root@192.168.5.207
+```
+
+1. You might have noticed that internal language of shell is Chinese. You can change it to your preferred language if you need:
+```
+dpkg-reconfigure locales
+```
+
+1. You'll need to install following components:
+```
+apt-get update
+apt-get install xorg xfce4 mousepad onboard lsof qjoypad libfuse2
+echo startx > /mnt/mmc/Roms/APPS/0-LinuxDesktop.sh
+```
+
+1. Restart the console, and connect to console via SSH again.
+
+1. Browse to "App Center" - "Apps" - "TF-1", and launch "0-LinuxDesktop.sh", then you'll see Xfce desktop is greeting you.
+
+1. Transfer tango-aarch64-linux.AppImage to root directory via SFTP or any method you prefer, then grant execute permission on it.
+https://github.com/HikariCalyx/tango/releases/download/v4.1.5_r2/tango-aarch64-linux.AppImage
+```
+# Assuming it's placed at "root" directory
+chmod +x /root/tango-aarch64-linux.AppImage
+```
+
+1. Create a bash script named tango.sh, then grant execute permission:
+```
+#!/bin/bash
+
+SWAPF=/mnt/data/swapfile
+if [ -f $SWAPF ]; then
+    fallocate -l 1G $SWAPF
+    chmod 0600 $SWAPF
+    mkswap $SWAPF
+fi
+swapon $SWAPF
+
+export SDL_GAMECONTROLLERCONFIG="19000000010000000100000000010000,ANBERNIC-keys,a:b0,b:b1,x:b3,y:b2,back:b8,guide:b6,start:b7,leftshoulder:b4,rightshoulder:b5,dpup:h0.1,dpleft:h0.8,dpdown:h0.4,dpright:h0.2,leftx:a0,lefty:a1,lefttrigger:b9,righttrigger:b10,platform:Linux"
+export SDL_JOYSTICK_DEVICE="/dev/input/js0"
+
+echo 2 > /sys/class/power_supply/axp2202-battery/nds_pwrkey
+/roms/ports/PortMaster/gptokeyb xbox360 -1 & /root/tango-aarch64-linux.AppImage
+echo 0 > /sys/class/power_supply/axp2202-battery/nds_pwrkey
+```
+
+1. Now run tango via this script and transfer game ROM images with SFTP or any method you like to `/root/Documents/Tango/roms/` (assuming English). [You can learn how to get game ROM images here](https://github.com/HikariCalyx/tango/wiki/How-to-get-game-ROM-images-legally).
+
+1. (Optional) Transfer your save data with SFTP or any method you like to `/root/Documents/Tango/saves/` (assuming English).
+
+1. Finish welcome screen with your external keyboard and mouse. You may want to remap your controllers in Options - Input.
+
+1. For best experience, we recommend you to run Tango in full screen mode. You can choose your preferred save data like you've used to on Desktop, then send pair code to other players and enjoy netbattling.
+
+## Known issues
+- Doing this will break RetroArch feature inside of OS. Therefore, we recommend you to do this with another SD card.
+- Swapfile must be enabled to prevent out of memory issue.
+- It's barely playable, but the framerate is pretty low due to lack of optimization.
+
+## Demonstration
+https://www.youtube.com/watch?v=2kpmTrBX148
