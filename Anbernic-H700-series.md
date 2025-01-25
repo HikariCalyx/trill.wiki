@@ -1,5 +1,5 @@
 ## Introduction
-Anbernic released many Allwinner H700 based handheld consoles, some of them mimics design of original GBA hardware, most notably RG35XX SP and RG34XX. The stock OS is actually Ubuntu 22.04.
+Anbernic released many Allwinner H700 based handheld consoles, some of them mimic design of original GBA hardware, most notably RG35XX SP and RG34XX. The stock OS is actually Ubuntu 22.04.
 
 ## Tested Models
 - Anbernic RG35XX SP
