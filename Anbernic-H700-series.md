@@ -26,8 +26,9 @@ dpkg-reconfigure locales
 apt-get update
 apt-get install xorg xfce4 mousepad onboard lsof qjoypad libfuse2
 echo startx > /mnt/mmc/Roms/APPS/0-LinuxDesktop.sh
+reboot
 ```
-6. Restart the console, and connect to console via SSH again.
+6. Connect to console via SSH again.
 7. Browse to "App Center" - "Apps" - "TF-1", and launch "0-LinuxDesktop.sh", then you'll see Xfce desktop is greeting you.
 8. Transfer tango-aarch64-linux.AppImage to root directory via SFTP or any method you prefer, then grant execute permission on it.
 https://github.com/HikariCalyx/tango/releases/download/v4.1.5_r2/tango-aarch64-linux.AppImage
