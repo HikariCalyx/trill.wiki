@@ -1,4 +1,4 @@
-Since Valve doesn't provide either Steam or SteamCMD on Linux ARM platforms, it's difficult to download Mega Man Battle Network Legacy Collection on from Steam directly, then getting loaded by Trill on these platforms. Instead, you have to extract ROM images from legally purchased game.
+Since Valve doesn't provide either Steam or SteamCMD on Linux ARM platforms, it's difficult to download Mega Man Battle Network Legacy Collection from Steam directly, then getting loaded by Trill on these platforms. Instead, you have to extract ROM images from legally purchased game.
 
 The easiest way of getting game ROM images legally is, extract from Mega Man Battle Network Legacy Collection copy you purchased on Steam. However, getting ROM image for _Rockman EXE 4.5 - Real Operation_ requires you to dump your legally owned game cartridge, which is not covered here.
 
