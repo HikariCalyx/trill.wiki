@@ -31,7 +31,7 @@ dpkg-reconfigure locales
 5. You'll need to install following components:
 ```
 apt-get update
-apt-get install xorg libfuse2 libxkbcommon-x11-0 mesa* --install-recommends
+apt-get install unclutter xorg libfuse2 libxkbcommon-x11-0 mesa* --install-recommends
 xdg-user-dirs-update
 echo startx /root/tango.sh > /mnt/mmc/Roms/APPS/0-Tango.sh
 reboot
