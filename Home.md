@@ -9,3 +9,5 @@ For now, I have tested this unofficial fork on following devices:
 4. [[Anbernic H700 series]] (e.g. RG35XX SP, RG34XX)
 
 You can click on links above to get started.
+
+This unofficial fork is not a part of official Tango project.
