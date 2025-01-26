@@ -47,6 +47,14 @@ chmod +x /root/tango-aarch64-linux.AppImage
 ```
 #!/bin/bash
 
+SWAPF=/mnt/data/swapfile
+if [ -f $SWAPF ]; then
+    fallocate -l 1G $SWAPF
+    chmod 0600 $SWAPF
+    mkswap $SWAPF
+fi
+swapon $SWAPF
+
 export SDL_GAMECONTROLLERCONFIG="19000000010000000100000000010000,ANBERNIC-keys,a:b0,b:b1,x:b3,y:b2,back:b8,guide:b6,start:b7,leftshoulder:b4,rightshoulder:b5,dpup:h0.1,dpleft:h0.8,dpdown:h0.4,dpright:h0.2,leftx:a0,lefty:a1,lefttrigger:b9,righttrigger:b10,platform:Linux"
 export SDL_JOYSTICK_DEVICE="/dev/input/js0"
 
@@ -65,6 +73,7 @@ echo 0 > /sys/class/power_supply/axp2202-battery/nds_pwrkey
 ## Known issues
 - Doing this will break RetroArch feature inside of OS. Therefore, we recommend you to do this with another SD card.
 - Keyboard input is usable. For now you must edit /root/.config/tango/config.json manually. To exit Tango, execute `pkill tango`.
+- Swapfile must be enabled to prevent out of memory issue.
 - It's barely playable, but the framerate is pretty low due to lack of optimization.
 
 ## Demonstration
