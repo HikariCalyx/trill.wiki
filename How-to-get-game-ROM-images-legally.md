@@ -1,4 +1,4 @@
-Since Valve doesn't provide either Steam or SteamCMD on Linux ARM platforms, it's difficult to download Mega Man Battle Network Legacy Collection on from Steam directly, then getting loaded by Tango on these platforms. Instead, you have to extract ROM images from legally purchased game.
+Since Valve doesn't provide either Steam or SteamCMD on Linux ARM platforms, it's difficult to download Mega Man Battle Network Legacy Collection on from Steam directly, then getting loaded by Trill on these platforms. Instead, you have to extract ROM images from legally purchased game.
 
 The easiest way of getting game ROM images legally is, extract from Mega Man Battle Network Legacy Collection copy you purchased on Steam. However, getting ROM image for _Rockman EXE 4.5 - Real Operation_ requires you to dump your legally owned game cartridge, which is not covered here.
 
@@ -41,9 +41,9 @@ For extracting ROM images, please use 7-Zip or it's fork ([we recommend NanaZip]
 | exe6f.dat    | exe6f/rom_f.srl          | Rockman EXE 6 - Dennoujuu Faltzer (Japanese)            |
 | exe6f.dat    | exe6f/rom_f_e.srl        | Mega Man Battle Network 6 - Cybeast Falzar (English US) |
 
-3. Copy your extracted ROM images to Tango user directory, by default it should be:
+3. Copy your extracted ROM images to Trill user directory, by default it should be:
 ```
-~/Documents/Tango/roms/
+~/Documents/Trill/roms/
 ```
 
 4. Now enjoy the NetBattle.
@@ -89,9 +89,9 @@ For this you must use a homebrew-enabled Nintendo Switch, i.e. the Switch needs 
 | exe6f              | rom_f_e.srl              | Mega Man Battle Network 6 - Cybeast Falzar (English US) |
 
 7. To change to another volume, you can press [Home] button then [X] to close the entire JKSV, and repeat Step 3-6.
-8. Copy your extracted ROM images to Tango user directory, by default it should be:
+8. Copy your extracted ROM images to Trill user directory, by default it should be:
 ```
-~/Documents/Tango/roms/
+~/Documents/Trill/roms/
 ```
 
 9. Now enjoy the NetBattle.
