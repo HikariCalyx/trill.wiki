@@ -67,7 +67,7 @@ echo 0 > /sys/class/power_supply/axp2202-battery/nds_pwrkey
 11. transfer game ROM images with SFTP or any method you like to `/root/Documents/Tango/roms/` (assuming English). [You can learn how to get game ROM images here](https://github.com/HikariCalyx/tango/wiki/How-to-get-game-ROM-images-legally).
 12. (Optional) Transfer your save data with SFTP or any method you like to `/root/Documents/Tango/saves/` (assuming English).
 13. Finish welcome screen with your external keyboard and mouse. You may want to remap your controllers in Options - Input.
-14. For best experience, we recommend you to run Tango in full screen mode. You can choose your preferred save data like you've used to on Desktop, then send pair code to other players and enjoy netbattling.
+14. You can choose your preferred save data like you've used to on Desktop, then send pair code to other players and enjoy netbattling. (You'll have to use your external keyboard and mouse for now).
 15. Next time when you want to run Tango, you only need to run it via "App Center" - "Apps" - "TF-1".
 
 ## Known issues
