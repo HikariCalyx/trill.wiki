@@ -31,19 +31,19 @@ dpkg-reconfigure locales
 5. You'll need to install following components:
 ```
 apt-get update
-apt-get install xorg xfce4 mousepad onboard lsof qjoypad libfuse2
-echo startx > /mnt/mmc/Roms/APPS/0-LinuxDesktop.sh
+apt-get install xorg libfuse2 libxkbcommon-x11-0 mesa* --install-recommends
+xdg-user-dirs-update
+echo startx /root/tango.sh > /mnt/mmc/Roms/APPS/0-Tango.sh
 reboot
 ```
 6. Connect to console via SSH again after reboot.
-7. Browse to "App Center" - "Apps" - "TF-1", and launch "0-LinuxDesktop.sh", then you'll see Xfce desktop is greeting you.
-8. Transfer tango-aarch64-linux.AppImage to root directory via SFTP or any method you prefer, then grant execute permission on it.
+7. Transfer tango-aarch64-linux.AppImage to "root" directory via SFTP or any method you prefer, then grant execute permission on it.
 https://github.com/HikariCalyx/tango/releases/download/v4.1.5_r2/tango-aarch64-linux.AppImage
 ```
 # Assuming it's placed at "root" directory
 chmod +x /root/tango-aarch64-linux.AppImage
 ```
-9. Create a bash script named tango.sh, then grant execute permission:
+8. Create a bash script named tango.sh, then grant execute permission:
 ```
 #!/bin/bash
 
@@ -62,12 +62,13 @@ echo 2 > /sys/class/power_supply/axp2202-battery/nds_pwrkey
 /roms/ports/PortMaster/gptokeyb xbox360 -1 & /root/tango-aarch64-linux.AppImage
 echo 0 > /sys/class/power_supply/axp2202-battery/nds_pwrkey
 ```
-10. Now run tango via this script.
+9. Now run tango via "App Center" - "Apps" - "TF-1".
+10. Please use your external mouse to finish setup wizard.
 11. transfer game ROM images with SFTP or any method you like to `/root/Documents/Tango/roms/` (assuming English). [You can learn how to get game ROM images here](https://github.com/HikariCalyx/tango/wiki/How-to-get-game-ROM-images-legally).
 12. (Optional) Transfer your save data with SFTP or any method you like to `/root/Documents/Tango/saves/` (assuming English).
 13. Finish welcome screen with your external keyboard and mouse. You may want to remap your controllers in Options - Input.
 14. For best experience, we recommend you to run Tango in full screen mode. You can choose your preferred save data like you've used to on Desktop, then send pair code to other players and enjoy netbattling.
-15. Next time when you want to run Tango, you only need to do step 7, 10.
+15. Next time when you want to run Tango, you only need to run it via "App Center" - "Apps" - "TF-1".
 
 ## Known issues
 - Doing this will break RetroArch feature inside of OS. Therefore, we recommend you to do this with another SD card.
