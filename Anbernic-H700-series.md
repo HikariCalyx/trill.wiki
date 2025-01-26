@@ -10,7 +10,7 @@ Anbernic released many Allwinner H700 based handheld consoles, some of them mimi
 - Anbernic RG35XX H
 - Anbernic RG35XX PLUS
 - Anbernic RG40XX H
-- Anbernic RG Cube XX
+- Anbernic RG Cube XX (Not be confused with RG Cube running Android)
 
 ## Getting Started
 Currently you have to prepare an external keyboard and mouse (can be connected via either Bluetooth or USB-C) for better operation, since Tango is not optimized for handheld consoles without touch screen.
