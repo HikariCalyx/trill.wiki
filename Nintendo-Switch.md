@@ -4,7 +4,7 @@ With maintainers from Switchroot team's effort, it's now possible to run Tango A
 For running Tango on Switch, you should install Ubuntu 22.04 or newer OS. [How to install it is covered by Switchroot wiki.](https://wiki.switchroot.org/wiki)
 
 ## Install Tango
-Tango installation is pretty straightforward. Just [download the "tango-aarch64-linux.AppImage" from releases page](https://github.com/HikariCalyx/tango/releases/latest) and run it.
+Tango installation is pretty straightforward. Just [download the "tango-aarch64-linux.AppImage" from releases page](https://github.com/HikariCalyx/trill/releases/latest) and run it.
 
 ## Tips of operating Tango on Switch
 1. We don't recommend you to input code on Switch directly. Instead, you can roll a random code and send to your opponent.
