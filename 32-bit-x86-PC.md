@@ -1,6 +1,6 @@
 For historical reason, there are lots of cheap 32-bit x86 PCs you can find in the wild, especially Atom-based Netbooks and tablets. Usually these devices are unable to install 64bit Windows, and it's pretty difficult to find a Linux distro that works nicely on them.
 
-Which is the reason why I released 32-bit x86 (aka i686) Tango.
+Which is the reason why I released 32-bit x86 (aka i686) Trill.
 
 ## System Requirements
 
@@ -12,21 +12,21 @@ Which is the reason why I released 32-bit x86 (aka i686) Tango.
 You don't really need to use Windows 10 for this usage. On many Atom Netbooks and tablets, Windows 8.1 with all of ProvisionedAppxPackage removed runs better than Windows 7 or 10.
 
 ## Get Started
-1. Please download and install Tango from here:
-https://github.com/HikariCalyx/tango/releases/tag/v4.1.5-win32_r2
+1. Please download and install Trill from here:
+https://github.com/HikariCalyx/tango/releases/latest
 
 1. Follow this procedure to get game ROM images:
 https://github.com/HikariCalyx/tango/wiki/How-to-get-game-ROM-images-legally
 
-1. Copy game ROM images according to guidance in Tango, then enjoy NetBattling.
+1. Copy game ROM images according to guidance in Trill, then enjoy NetBattling.
 
 ## What if I want to export the gameplay procedure to MP4?
 You can transfer the tangoreplay file to your modern hardware and export the video. You really should not give your old PC too much pressure. Or, ask your opponent to export the video.
 
 ## FAQ
 - Q1: Why no Windows 7 support?
-    - A1: Windows 7 lacks necessary API for running Tango.
-- Q2: Can I get Tango for 32-bit Linux?
+    - A1: Windows 7 lacks necessary API for running Trill.
+- Q2: Can I get Trill for 32-bit Linux?
     - A2: Sure, but it's pretty difficult to use, see https://github.com/tangobattle/tango/issues/187
 - Q3: Can I just run Steam on these old PCs?
     - A3: Maybe, but BNLC is only targeted to 64-bit Windows, and Steam will not allow you download 64-bit games on PCs that unable to run 64-bit programs.
