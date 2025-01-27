@@ -13,10 +13,10 @@ You don't really need to use Windows 10 for this usage. On many Atom Netbooks an
 
 ## Get Started
 1. Please download and install Trill from here:
-https://github.com/HikariCalyx/tango/releases/latest
+https://github.com/HikariCalyx/trill/releases/latest
 
 1. Follow this procedure to get game ROM images:
-https://github.com/HikariCalyx/tango/wiki/How-to-get-game-ROM-images-legally
+https://github.com/HikariCalyx/trill/wiki/How-to-get-game-ROM-images-legally
 
 1. Copy game ROM images according to guidance in Trill, then enjoy NetBattling.
 
