@@ -24,7 +24,7 @@ ARM32 devices with Windows Mobile/CE, Windows Phone (including Windows 10 Mobile
 - Xiaomi Poco X3 Pro
 
 ## Get Started
-1. Install [OpenCL, OpenGL and Vulkan Compatibility Pack from Microsoft Store](https://apps.microsoft.com/detail/9NQPSL29BFFF).
+1. Install [OpenCL, OpenGL and Vulkan Compatibility Pack from Microsoft Store](https://apps.microsoft.com/detail/9NQPSL29BFFF). Trill will not run without it.
 
 2. Download and install Trill from here:
 https://github.com/HikariCalyx/trill/releases/latest
