@@ -18,7 +18,7 @@ ARM32 devices with Windows Mobile/CE, Windows Phone (including Windows 10 Mobile
 - Samsung Galaxy Book Go
 
 ### Unofficial WoA devices
-Note: This wiki does not cover how to get Windows 10/11 ARM64 on these devices.
+Note: This wiki will not cover how to get Windows 10/11 ARM64 on these devices.
 - Microsoft Lumia 950 and 950 XL
 - Microsoft Surface Duo
 - Xiaomi Mi 9T Pro / Redmi K20 Pro
