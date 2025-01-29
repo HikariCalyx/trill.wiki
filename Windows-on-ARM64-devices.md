@@ -12,6 +12,7 @@ ARM32 devices with Windows Mobile/CE, Windows Phone (including Windows 10 Mobile
 ## Example devices
 ### Official WoA devices
 - ASUS NovaGo TP370QL
+- Huawei Matebook E 2019
 - Microsoft Surface X
 - Microsoft Windows Dev Kit 2023 (Project Volterra)
 - Samsung Galaxy Book Go
