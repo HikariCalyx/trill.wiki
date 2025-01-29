@@ -24,11 +24,12 @@ ARM32 devices with Windows Mobile/CE, Windows Phone (including Windows 10 Mobile
 - Xiaomi Poco X3 Pro
 
 ## Get Started
-1. Install [OpenCL, OpenGL and Vulkan Compatibility Pack from Microsoft Store].(https://apps.microsoft.com/detail/9NQPSL29BFFF)
+1. Install [OpenCL, OpenGL and Vulkan Compatibility Pack from Microsoft Store](https://apps.microsoft.com/detail/9NQPSL29BFFF).
+
 2. Download and install Trill from here:
 https://github.com/HikariCalyx/trill/releases/latest
 
-For Windows 10, you should use trill-i686-windows.exe. For Windows 11, you can choose either trill-i686-windows.exe or trill-x86_64-windows.exe.
+For Windows 10, you should use trill-i686-windows.exe. For Windows 11, you can choose either trill-i686-windows.exe or trill-x86_64-windows.exe, or simply [use official Tango build](https://github.com/tangobattle/tango/releases/latest).
 
 3. For Windows 11, you can simply install Steam and download Mega Man Battle Network Legacy Collection. For Windows 10, follow this guide to get and copy game ROM images.
 https://github.com/HikariCalyx/trill/wiki/How-to-get-game-ROM-images-legally
