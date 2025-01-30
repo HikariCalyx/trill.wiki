@@ -13,7 +13,7 @@ Anbernic released many Allwinner H700 based handheld consoles, some of them mimi
 - Anbernic RG Cube XX (Not be confused with RG Cube running Android)
 
 ## Getting Started
-Currently you have to prepare an external keyboard and mouse (can be connected via either Bluetooth or USB-C) for better operation, since Tango is not optimized for handheld consoles without touch screen.
+Currently you have to prepare an external keyboard and mouse (can be connected via either Bluetooth or USB-C) for better operation, since Trill is not optimized for handheld consoles without touch screen.
 
 1. Please enable SSH on these handheld consoles. We recommend you use this individual OS image.
 https://github.com/cbepx-me/Anbernic-H700-RG-xx-StockOS-Modification/releases/latest
@@ -33,17 +33,17 @@ dpkg-reconfigure locales
 apt-get update
 apt-get install unclutter xorg libfuse2 libxkbcommon-x11-0 mesa* --install-recommends
 xdg-user-dirs-update
-echo startx /root/tango.sh > /mnt/mmc/Roms/APPS/0-Tango.sh
+echo startx /root/trill.sh > /mnt/mmc/Roms/APPS/0-Trill.sh
 reboot
 ```
 6. Connect to console via SSH again after reboot.
-7. Transfer tango-aarch64-linux.AppImage to "root" directory via SFTP or any method you prefer, then grant execute permission on it.
-https://github.com/HikariCalyx/tango/releases/download/v4.1.5_r2/tango-aarch64-linux.AppImage
+7. Transfer trill-aarch64-linux.AppImage to "root" directory via SFTP or any method you prefer, then grant execute permission on it.
+https://github.com/HikariCalyx/trill/releases/download/latest/trill-aarch64-linux.AppImage
 ```
 # Assuming it's placed at "root" directory
-chmod +x /root/tango-aarch64-linux.AppImage
+chmod +x /root/trill-aarch64-linux.AppImage
 ```
-8. Create a bash script named tango.sh, then grant execute permission:
+8. Create a bash script named trill.sh, then grant execute permission:
 ```
 #!/bin/bash
 
@@ -59,20 +59,20 @@ export SDL_GAMECONTROLLERCONFIG="19000000010000000100000000010000,ANBERNIC-keys,
 export SDL_JOYSTICK_DEVICE="/dev/input/js0"
 
 echo 2 > /sys/class/power_supply/axp2202-battery/nds_pwrkey
-/roms/ports/PortMaster/gptokeyb xbox360 -1 & /root/tango-aarch64-linux.AppImage
+/roms/ports/PortMaster/gptokeyb xbox360 -1 & /root/trill-aarch64-linux.AppImage
 echo 0 > /sys/class/power_supply/axp2202-battery/nds_pwrkey
 ```
 9. Now run tango via "App Center" - "Apps" - "TF-1".
 10. Please use your external mouse to finish setup wizard.
-11. transfer game ROM images with SFTP or any method you like to `/root/Documents/Tango/roms/` (assuming English). [You can learn how to get game ROM images here](https://github.com/HikariCalyx/tango/wiki/How-to-get-game-ROM-images-legally).
-12. (Optional) Transfer your save data with SFTP or any method you like to `/root/Documents/Tango/saves/` (assuming English).
+11. transfer game ROM images with SFTP or any method you like to `/root/Documents/Trill/roms/` (assuming English). [You can learn how to get game ROM images here](https://github.com/HikariCalyx/trill/wiki/How-to-get-game-ROM-images-legally).
+12. (Optional) Transfer your save data with SFTP or any method you like to `/root/Documents/Trill/saves/` (assuming English).
 13. Finish welcome screen with your external keyboard and mouse. You may want to remap your controllers in Options - Input.
 14. You can choose your preferred save data like you've used to on Desktop, then send pair code to other players and enjoy netbattling. (You'll have to use your external keyboard and mouse for now).
 15. Next time when you want to run Tango, you only need to run it via "App Center" - "Apps" - "TF-1".
 
 ## Known issues
 - Doing this will break RetroArch feature inside of OS. Therefore, we recommend you to do this with another SD card.
-- Keyboard input is usable. For now you must edit /root/.config/tango/config.json manually. To exit Tango, execute `pkill tango`.
+- Keyboard input is usable. For now you must edit /root/.config/trill/config.json manually. To exit Trill. execute `pkill trill`.
 - Swapfile must be enabled to prevent out of memory issue.
 - It's barely playable, but the framerate is pretty low due to lack of optimization.
 
