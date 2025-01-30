@@ -4,7 +4,7 @@ With maintainers from Switchroot team's effort, it's now possible to run Trill A
 For running Trill on Switch, you should install Ubuntu 22.04 or newer OS. [How to install it is covered by Switchroot wiki.](https://wiki.switchroot.org/wiki)
 
 ## Install Trill
-Trill installation is pretty straightforward. Just [download the "tango-aarch64-linux.AppImage" from releases page](https://github.com/HikariCalyx/trill/releases/latest) and run it.
+Trill installation is pretty straightforward. Just [download the "trill-aarch64-linux.AppImage" from releases page](https://github.com/HikariCalyx/trill/releases/latest) and run it.
 
 ## Tips of operating Trill on Switch
 1. We don't recommend you to input code on Switch directly. Instead, you can roll a random code and send to your opponent.
