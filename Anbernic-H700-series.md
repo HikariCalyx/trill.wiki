@@ -68,7 +68,7 @@ echo 0 > /sys/class/power_supply/axp2202-battery/nds_pwrkey
 12. (Optional) Transfer your save data with SFTP or any method you like to `/root/Documents/Trill/saves/` (assuming English).
 13. Finish welcome screen with your external keyboard and mouse. You may want to remap your controllers in Options - Input.
 14. You can choose your preferred save data like you've used to on Desktop, then send pair code to other players and enjoy netbattling. (You'll have to use your external keyboard and mouse for now).
-15. Next time when you want to run Tango, you only need to run it via "App Center" - "Apps" - "TF-1".
+15. Next time when you want to run Trill, you only need to run it via "App Center" - "Apps" - "TF-1".
 
 ## Known issues
 - Doing this will break RetroArch feature inside of OS. Therefore, we recommend you to do this with another SD card.
