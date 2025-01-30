@@ -13,7 +13,7 @@ Anbernic released many Allwinner H700 based handheld consoles, some of them mimi
 - Anbernic RG Cube XX (Not be confused with RG Cube running Android)
 
 ## Getting Started
-Currently you have to prepare an external keyboard and mouse (can be connected via either Bluetooth or USB-C) for better operation, since Trill is not optimized for handheld consoles without touch screen.
+Currently you have to prepare an external keyboard and mouse (can be connected via either Bluetooth or USB-C) for better operation, since Trill is not optimized for handheld consoles without touch screen yet when this page is published.
 
 1. Please enable SSH on these handheld consoles. We recommend you use this individual OS image.
 https://github.com/cbepx-me/Anbernic-H700-RG-xx-StockOS-Modification/releases/latest
