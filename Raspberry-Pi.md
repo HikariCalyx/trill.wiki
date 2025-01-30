@@ -29,18 +29,18 @@ sudo mkswap ./swapfile
 sudo swapon ./swapfile
 ```
 
-## Download and Install Tango
+## Download and Install Trill
 1. Please install libfuse2 with following command. It's not installed on Raspberry Pi OS by default.
 ```bash
 sudo apt-get install libfuse2
 ```
 
-2. Download Tango AppImage here according to the architecture of Raspberry Pi OS you have installed.
-https://github.com/HikariCalyx/tango/releases/latest
+2. Download Trill AppImage here according to the architecture of Raspberry Pi OS you have installed.
+https://github.com/HikariCalyx/trill/releases/latest
 
 3. Take the aarch64 build for example, please grant execute permission with following command:
 ```bash
-chmod +x /path/to/tango-aarch64-linux.AppImage
+chmod +x /path/to/trill-aarch64-linux.AppImage
 ```
 
-4. Now you can run Tango AppImage and enjoy. [For getting game ROM images, please see here.](https://github.com/HikariCalyx/tango/wiki/How-to-get-game-ROM-images-legally)
+4. Now you can run Trill AppImage and enjoy. [For getting game ROM images, please see here.](https://github.com/HikariCalyx/trill/wiki/How-to-get-game-ROM-images-legally)
