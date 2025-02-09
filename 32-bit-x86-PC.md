@@ -7,11 +7,9 @@ Which is the reason why I released 32-bit x86 (aka i686) Trill.
 - CPU: Any x86 processors released since 2003. Would be better if PAE, NX, SSE2 support are covered. If it supports running 64bit OS then you probably wouldn't read this.
 - RAM: 1GB or greater
 - Disk Space: 15GB or greater
-- OS: Windows 8.1 with Update 3 (6.3.9600.17415) or newer
+- OS: Windows 7 ([under certain conditions, see here](https://github.com/HikariCalyx/trill/wiki/Windows-7)) or newer
 
 You don't really need to use Windows 10 for this usage. On many Atom Netbooks and tablets, Windows 8.1 with all of ProvisionedAppxPackage removed runs better than Windows 7 or 10.
-
-[For running on Windows 7 see here](https://github.com/HikariCalyx/trill/wiki/Windows-7)
 
 ## Get Started
 1. Please download and install Trill from here:
