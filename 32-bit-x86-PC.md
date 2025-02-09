@@ -11,6 +11,8 @@ Which is the reason why I released 32-bit x86 (aka i686) Trill.
 
 You don't really need to use Windows 10 for this usage. On many Atom Netbooks and tablets, Windows 8.1 with all of ProvisionedAppxPackage removed runs better than Windows 7 or 10.
 
+[For running on Windows 7 see here](https://github.com/HikariCalyx/trill/wiki/Windows-7)
+
 ## Get Started
 1. Please download and install Trill from here:
 https://github.com/HikariCalyx/trill/releases/latest
@@ -24,14 +26,12 @@ https://github.com/HikariCalyx/trill/wiki/How-to-get-game-ROM-images-legally
 You can transfer the tangoreplay file to your modern hardware and export the video. You really should not give your old PC too much pressure. Or, ask your opponent to export the video.
 
 ## FAQ
-- Q1: Why no Windows 7 support?
-    - A1: Windows 7 lacks necessary API for running Trill.
-- Q2: Can I get Trill for 32-bit Linux?
-    - A2: Sure, but it's pretty difficult to use, see https://github.com/tangobattle/tango/issues/187
-- Q3: Can I just run Steam on these old PCs?
-    - A3: Maybe, but BNLC is only targeted to 64-bit Windows, and Steam will not allow you download 64-bit games on PCs that unable to run 64-bit programs.
-- Q4: Can I use [OneCore API](https://github.com/Skulltrail192/One-Core-API-Binaries) to run Trill on Windows XP?
-    - A4: Yes, with following issues. First 2 are likely related to winsock2 API:
+- Q1: Can I get Trill for 32-bit Linux?
+    - A1: Sure, but it's pretty difficult to use, see https://github.com/tangobattle/tango/issues/187
+- Q2: Can I just run Steam on these old PCs?
+    - A2: Maybe, but BNLC is only targeted to 64-bit Windows, and Steam will not allow you download 64-bit games on PCs that unable to run 64-bit programs.
+- Q3: Can I use [OneCore API](https://github.com/Skulltrail192/One-Core-API-Binaries) to run Trill on Windows XP?
+    - A3: Yes, with following issues. First 2 are likely related to winsock2 API:
          - The update check must be disabled manually under `%AppData%\Trill\config\config.json`: `"enable_updater": false`.
          - Matchmaking server cannot be connected.
          - You have to run the Installer every time. The program located at `%USERPROFILE%\Local Settings\Application Data\Trill\Trill.exe` cannot be run for some reason.
