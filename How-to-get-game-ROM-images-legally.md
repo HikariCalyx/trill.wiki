@@ -98,5 +98,5 @@ For this you must use a homebrew-enabled Nintendo Switch, i.e. the Switch needs 
 
 ## FAQ
 
-- Q1: Can I just dump my game cartridge?
+- Q1: Can I just use the backup from my game cartridge?
     - A1: Yes, but you may want to patch them with patches provided here if they cannot be recognized by Tango/Trill: https://github.com/tangobattle/rom-patches
