@@ -29,4 +29,5 @@ For 64-bit Windows 7, you should place the DLL files to:
 
 6. Now you can run Tango or Trill properly.
 
-![image](https://github.com/user-attachments/assets/fbca8942-9806-4251-b053-e315ca26d3c2)
+![Windows 7 x64-2025-02-09-13-34-01](https://github.com/user-attachments/assets/5994100f-8d74-4f71-b6cf-53834c827db7)
+
