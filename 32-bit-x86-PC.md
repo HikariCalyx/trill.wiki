@@ -31,7 +31,7 @@ You can transfer the tangoreplay file to your modern hardware and export the vid
 - Q3: Can I just run Steam on these old PCs?
     - A3: Maybe, but BNLC is only targeted to 64-bit Windows, and Steam will not allow you download 64-bit games on PCs that unable to run 64-bit programs.
 - Q4: Can I use [OneCore API](https://github.com/Skulltrail192/One-Core-API-Binaries) to run Trill on Windows XP?
-    - A4: Yes, with following issues (which we don't expect a fix):
+    - A4: Yes, with following issues. First 2 are likely related to winsock2 API:
          - The update check must be disabled manually under `%AppData%\Trill\config\config.json`: `"enable_updater": false`.
          - Matchmaking server cannot be connected.
          - You have to run the Installer every time. The program located at `%USERPROFILE%\Local Settings\Application Data\Trill\Trill.exe` cannot be run for some reason.
