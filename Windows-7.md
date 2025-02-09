@@ -21,9 +21,9 @@ For 64-bit Windows 7, you should place the DLL files to:
 
 3. Install Tango or Trill based on your system architecture, and click OK on the error message.
 
-4. Right click on installed Tango or Trill shortcut, choose "Open File Location", then right click on tango.exe and choose Properties.
+4. Right click on installed Tango or Trill shortcut, choose "Open File Location", then right click on tango.exe and choose Properties. 
 
-5. Go to VxKex tab, and check "Enable VxKex for this program", then click OK.
+5. Go to VxKex tab, and check "Enable VxKex for this program", then click OK. Note you can't do this on the shortcut directly.
 
 ![image](https://github.com/user-attachments/assets/faeffb80-f0d9-4b42-b118-419cfb04dfd5)
 
