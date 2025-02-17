@@ -11,7 +11,7 @@ Here are requirements for running Tango or Trill on Windows 7:
 
 2. Install Tango or Trill based on your system architecture, and click OK on the error message.
 
-3. Go to VxKex tab of tango.exe or trill.exe properties window (the window without Shortcut text), and check "Enable VxKex for this program", then click OK. Note you can't do this on the shortcut directly.
+3. Go to VxKex tab, and check "Enable VxKex for this program", then click OK. 
 
 ![image](https://github.com/user-attachments/assets/faeffb80-f0d9-4b42-b118-419cfb04dfd5)
 
