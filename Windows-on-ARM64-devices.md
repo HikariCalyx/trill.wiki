@@ -37,3 +37,8 @@ For Windows 10, you should use trill-i686-windows.exe. For Windows 11, you can c
 https://github.com/HikariCalyx/trill/wiki/How-to-get-game-ROM-images-legally
 
 4. Now run Trill and enjoy NetBattling. For best experience, you may need a Bluetooth gamepad.
+
+## Recommended Blutooth Gamepads
+- Nintendo Switch Pro Controller
+- 8bitdo SN30 Pro
+- BSP-D3 Stretchable Controller (You should press RB + Power button to enter X-input pairing mode)
