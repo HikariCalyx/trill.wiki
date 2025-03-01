@@ -40,5 +40,6 @@ https://github.com/HikariCalyx/trill/wiki/How-to-get-game-ROM-images-legally
 
 ## Recommended Blutooth Gamepads
 - Nintendo Switch Pro Controller
-- 8bitdo SN30 Pro
+- 8BitDo SN30 Pro
+- Shanwan Q36
 - BSP-D3 Stretchable Controller (You should press [X◻️] + Power button to enter pairing mode 3)
