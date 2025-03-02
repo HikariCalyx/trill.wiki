@@ -42,4 +42,4 @@ https://github.com/HikariCalyx/trill/wiki/How-to-get-game-ROM-images-legally
 - Nintendo Switch Pro Controller
 - 8BitDo SN30 Pro
 - Shanwan Q36
-- BSP-D3 Stretchable Controller (You should press [X◻️] + Power button to enter pairing mode 3 for best stability)
+- BSP-D3 Stretchable Controller (You should press [B⚪] + Power button to enter pairing mode 3 for best stability)
