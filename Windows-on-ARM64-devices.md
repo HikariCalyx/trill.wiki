@@ -1,4 +1,7 @@
-Since Windows 10 Version 1709, ARM64 processors are now capable of running x86 apps in a decent speed. Windows 10 released before Build 21390 were capable of running 32-bit x86 apps, and Windows 11 can run 64-bit x86 apps as well. However, running them requires some tricks, which will be covered below.
+Since Windows 10 Version 1709, ARM64 processors are now capable of running x86 apps in a decent speed. Windows 10 released before Build 21390 were capable of running 32-bit x86 apps, and Windows 11 can run 64-bit x86 apps as well. However, running them requires some tricks, which will be covered below. ~~Now imagine the possibility of running it on Android~~
+
+![image](https://github.com/user-attachments/assets/a665f4e0-8f1c-4820-8f02-b92c7ed566a8)
+
 
 ## System Requirements
 
