@@ -72,7 +72,7 @@ echo 0 > /sys/class/power_supply/axp2202-battery/nds_pwrkey
 
 ## Known issues
 - Doing this will break RetroArch feature inside of OS. Therefore, we recommend you to do this with another SD card.
-- Keyboard input is usable. For now you must edit /root/.config/trill/config.json manually. To exit Trill. execute `pkill trill`.
+- Keyboard input is unusable. For now you must edit /root/.config/trill/config.json manually. To exit Trill. execute `pkill trill`.
 - Swapfile must be enabled to prevent out of memory issue.
 - It's barely playable, but the framerate is pretty low due to lack of optimization.
 
