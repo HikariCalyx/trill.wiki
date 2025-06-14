@@ -5,6 +5,9 @@ Here are requirements for running Tango or Trill on Windows 7:
 - Windows 7 must have Service Pack 1 installed.
 - [Have latest security updates installed](https://update7.simplix.info).
 
+Trill will not run on a PC without PAE, NX, SSE2 instructions. (e.g. Pentium III)
+
+![trill_win7_p3tualatin](https://github.com/user-attachments/assets/8b619a32-9de6-4b13-bf15-db7745ee9be1)
 
 # Procedure
 1. Install [VxKex NEXT](https://github.com/YuZhouRen86/VxKex-NEXT/releases/latest).
