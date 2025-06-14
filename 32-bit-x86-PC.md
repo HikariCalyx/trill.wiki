@@ -9,10 +9,6 @@ Which is the reason why I released 32-bit x86 (aka i686) Trill.
 - Disk Space: 15GB or greater
 - OS: Windows 7 ([under certain conditions, see here](https://github.com/HikariCalyx/trill/wiki/Windows-7)) or newer
 
-Trill will not run on a PC without PAE, NX, SSE2 instructions. (e.g. Pentium III)
-
-![trill_win7_p3tualatin](https://github.com/user-attachments/assets/8b619a32-9de6-4b13-bf15-db7745ee9be1)
-
 You don't really need to use Windows 10 for this usage. On many Atom Netbooks and tablets, Windows 8.1 with all of ProvisionedAppxPackage removed runs better than Windows 7 or 10.
 
 ## Get Started
