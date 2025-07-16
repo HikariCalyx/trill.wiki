@@ -100,14 +100,14 @@ no-stun-backward-compatibility
 response-origin-only-with-rfc5780
 ```
 
-For example, if your external IP is `123.45.67.89`, assigned domain is `tango.example.com`, with username tango_user and the password tango_password, so you should write:
+For example, if your external IP is `123.45.67.89`, assigned domain is `matchmaking.tango.example.com`, with username tango_user and the password tango_password, so you should write:
 ```
 listening-port=3478
 listening-ip=0.0.0.0
 listening-ip=::
 external-ip=123.45.67.89
 user=tango_user:tango_password
-realm=tango.example.com
+realm=matchmaking.tango.example.com
 lt-cred-mech
 syslog
 no-rfc5780
@@ -121,9 +121,44 @@ sudo systemctl enable coturn
 sudo systemctl start coturn
 ```
 
+## Configure NGINX reverse proxy and secured WebSocket
+If you plan to host it on port 80 or 443, you should set USE_X_REAL_IP to true and configure NGINX.
+
+Install NGINX if you haven't:
+```bash
+sudo apt install nginx
+```
+
+Create configuration file `/etc/nginx/sites-enabled/tango-matchmaking-server`:
+```
+map $http_upgrade $connection_upgrade {
+    default upgrade;
+    ''      close;
+}
+
+server {
+    listen 80;
+    listen [::]:80;
+    server_name trill.example.com;
+
+    location / {
+        proxy_pass http://127.0.0.1:1984;
+        proxy_http_version 1.1;
+        proxy_pass_request_headers on;
+        include proxy_params;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection $connection_upgrade;
+    }
+}
+```
+### SSL protection
+If you prefer secured WebSocket (wss://) protocol instead of unsecured WebSocket (ws://), you'll need to request SSL certificate. 
+
+[You can read this to learn how to request Let's Encrypt SSL certificate](https://certbot.eff.org/instructions?ws=nginx&os=snap)
+
 ## Run service
 
-Now you can making it online.
+Now you can run it.
 
 ```bash
 sudo systemctl daemon-reload
@@ -134,4 +169,4 @@ systemctl status tango-matchmaking-server
 
 ## Try it
 
-In matchmaking endpoint section of Netplay tab, input: `ws://123.45.67.89:1984`, and enjoy.
+In matchmaking endpoint section of Netplay tab, input: `ws://123.45.67.89:1984` or `wss://matchmaking.tango.example.com`, and enjoy.
