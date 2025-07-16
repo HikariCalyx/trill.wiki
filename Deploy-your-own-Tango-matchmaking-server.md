@@ -183,4 +183,4 @@ udp/49152-65535
 
 ## Try it
 
-In matchmaking endpoint section of Netplay tab, input: `ws://123.45.67.89:1984` or `wss://matchmaking.tango.example.com`, and enjoy.
+In matchmaking endpoint section of Netplay tab, input: `ws://123.45.67.89:1984` or `wss://matchmaking.tango.example.com`, and enjoy. If your server is located at same country as where you and your opponent live, you'll get extremely ideal experience.
