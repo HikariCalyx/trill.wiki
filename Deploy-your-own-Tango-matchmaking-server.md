@@ -167,6 +167,20 @@ sudo systemctl start tango-matchmaking-server
 systemctl status tango-matchmaking-server
 ```
 
+## Firewall configuration
+In your server dashboard, you need to expose these ports.
+```
+tcp/80
+tcp/443
+tcp/1984
+tcp/3478
+udp/3478
+tcp/5349
+udp/5349
+tcp/49152-65535
+udp/49152-65535
+```
+
 ## Try it
 
 In matchmaking endpoint section of Netplay tab, input: `ws://123.45.67.89:1984` or `wss://matchmaking.tango.example.com`, and enjoy.
