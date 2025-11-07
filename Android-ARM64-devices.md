@@ -4,14 +4,49 @@ We're looking for experienced developers for porting this app to native APK. For
 
 ## Prerequisites
 Your Android device needs to have ARM64 support and as powerful enough as possible, otherwise Trill will not run. As of writing, it's tested on following devices:
-- Motorola edge 60 pro (Android 16, with MediaTek Dimensity 8350 Extreme)
-- Redmi K20 Pro / Xiaomi 9T Pro (Android 15, with Qualcomm Snapdragon 855)
-- Nokia X100 (Android 11, with Qualcomm Snapdragon 480)
-- Lenovo Tab M10 Plus (TB125FU, Android 13, with MediaTek Helio G80)
+- Motorola edge 60 pro (Android 16, with MediaTek Dimensity 8350 Extreme), Vortek (Universal)
+- Redmi K20 Pro / Xiaomi 9T Pro (Android 15, with Qualcomm Snapdragon 855), Turnip (Adreno)
+- Nokia X100 (Android 11, with Qualcomm Snapdragon 480), Turnip (Adreno)
+- AllDoCube iPlay 20 T1011 (Android 10, with Unisoc SC9863A), VirGL (Universal)
+
+Chromebooks may work, but we strongly recommend you use Linux version instead.
 
 ## Get Started
+
+### Download Trill for Windows installer
+You can download from here: https://github.com/HikariCalyx/trill/releases/latest
+Either trill-i686-windows.exe or trill-x86_64-windows.exe can be used.
+
+Make sure it's downloaded to Download directory of your device's storage. (a.k.a. `/storage/emulated/0/Download/`)
+
+### Transfer game ROM image to your device
+
+[To learn how to obtain ROM image, see here.](https://github.com/HikariCalyx/trill/wiki/How-to-get-game-ROM-images-legally)
+
+Make sure they're copied to Download directory of your device's storage. (a.k.a. `/storage/emulated/0/Download/`)
+
+You may place them to a separated subdirectory for better management. If you have preconfigured save data, copy them to same location as well.
+
+### Install Winlator and create container
 You can download latest Winlator from here: https://github.com/brunodev85/winlator/releases
 
-When creating Container, you can adjust the screen resolution according to the spec of your device. Ideally the height should be divisible by 160, such as 854x480, 1920x1080, 2560x1440. If you're not confident, choose 854x480.
+When creating Container, you can adjust the screen resolution according to the spec of your device. Ideally the height should be divisible by 160, such as 854x480, 1920x1080, 2560x1440. During first run, we do not recommend you use extremely high resolution especially when you're doing it on a phone - you can change it to higher resolution later.
 
 However, you'll need to change Graphics Driver according to your device's processor. Sometimes the default Vortek (Universal) doesn't work, and in this case you'll have to change the Graphics Driver. If your device has Qualcomm processor, choose "Turnip (Adreno)". Otherwise, choose "VirGL (Universal)", but it may not work reliably.
+
+### Install Trill
+In case you haven't used Winlator - the entire screen is a huge touchpad. Use your finger swipe the screen for moving the mouse, and double tap Drive D, then open the Trill installer you downloaded before by double tapping on it. Once Trill installed, it will show Welcome Screen when you have Graphics Driver correctly configured.
+
+You can copy GBA rom images and your save data in Welcome screen from Drive D to container's Documents/Trill/roms and Documents/Trill/saves directory.
+
+Then, you can change Trill's language, and define a name by tap back (or swipe from edge if you're using gestured navigation), and get virtual keyboard to input name.
+
+If Trill crashes immediately, please exit container and change Graphics Driver, then try to run again.
+
+### Configure touch controller
+You can download pre-configured file from here: https://raw.githubusercontent.com/HikariCalyx/tango-matchmaking-server/main/Virtual%20Gamepad.icp
+Then, head to Input Controls from left hamburger menu, tap Import Profile - Open File, and choose the icp file you downloaded.
+
+When you have it properly imported, head to Shortcuts from left hamburger menu, tap the 3 dots under Trill icon, choose "Settings", swipe to "ADVANCED", and change the Profile to "Virtual Gamepad". And finally, tap OK below. 
+
+Now you're ready for Netbattle on the go.
