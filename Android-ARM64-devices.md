@@ -35,6 +35,8 @@ When creating Container, you can adjust the screen resolution according to the s
 
 However, you'll need to change Graphics Driver according to your device's processor. Sometimes the default Vortek (Universal) doesn't work, and in this case you'll have to change the Graphics Driver. If your device has Qualcomm processor, choose "Turnip (Adreno)". Otherwise, choose "VirGL (Universal)". When using VirGL, you cannot run Trill at full screen mode or it will randomly show black screen.
 
+In left hamburger menu, choose Settings, and change Box64 preset to "Performance".
+
 ### Install Trill
 In case you haven't used Winlator - the entire screen is a huge touchpad. Use your finger swipe the screen for moving the mouse, and double tap Drive D, then open the Trill installer you downloaded before by double tapping on it. Once Trill installed, it will show Welcome Screen when you have Graphics Driver correctly configured.
 
@@ -49,9 +51,6 @@ You can download pre-configured file from here: https://raw.githubusercontent.co
 Then, head to Input Controls from left hamburger menu, tap Import Profile - Open File, and choose the icp file you downloaded.
 
 When you have it properly imported, head to Shortcuts from left hamburger menu, tap the 3 dots under Trill icon, choose "Settings", swipe to "ADVANCED", and change the Profile to "Virtual Gamepad GBA". And finally, tap OK below. 
-
-### Increase performance
-In left hamburger menu, choose Settings, and change Box64 preset to "Performance".
 
 ### Some suggestions
 You may change your on screen keyboard to float mode, so the matchmaking code text box will not be covered by keyboard. 
