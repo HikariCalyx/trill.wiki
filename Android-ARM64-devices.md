@@ -8,6 +8,7 @@ Your Android device needs to have ARM64 support (arm32-binder64, i.e. 32-bit OS 
 - Redmi K20 Pro / Xiaomi 9T Pro (Android 15, with Qualcomm Snapdragon 855), Turnip (Adreno)
 - Nokia X100 (Android 11, with Qualcomm Snapdragon 480), Turnip (Adreno)
 - AllDoCube iPlay 20 T1011 (Android 10, with Unisoc SC9863A), VirGL (Universal)
+- Lenovo Tab M10 Plus TB125FU (Android 13, with MediaTek Helio G80), VirGL (Universal)
 
 Chromebooks may work, but we strongly recommend you use Linux version instead.
 
@@ -41,7 +42,7 @@ You can copy GBA rom images and your save data in Welcome screen from Drive D to
 
 Then, you can change Trill's language, and define a name by tap back (or swipe from edge if you're using gestured navigation), and get virtual keyboard to input name.
 
-If Trill crashes immediately, please exit container and change Graphics Driver, then try to run again.
+If Trill crashes immediately, or shows black screen, please exit container and change Graphics Driver, then try to run again.
 
 ### Configure touch controller
 You can download pre-configured file from here: https://raw.githubusercontent.com/HikariCalyx/tango-matchmaking-server/main/Virtual%20Gamepad%20GBA.icp
