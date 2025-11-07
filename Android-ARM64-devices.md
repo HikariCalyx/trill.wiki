@@ -1,6 +1,6 @@
 This section introduces how to run Trill on Android devices with Winlator.
 
-We're looking for experienced developers for porting this app to native APK. For now, you'll have to utilize Winlator.
+We're looking for experienced developers for porting this app to native APK. For now, you'll have to utilize Winlator for running Trill.
 
 ## Prerequisites
 Your Android device needs to have ARM64 support and as powerful enough as possible, otherwise Trill will not run. As of writing, it's tested on following devices:
