@@ -50,5 +50,15 @@ Then, head to Input Controls from left hamburger menu, tap Import Profile - Open
 
 When you have it properly imported, head to Shortcuts from left hamburger menu, tap the 3 dots under Trill icon, choose "Settings", swipe to "ADVANCED", and change the Profile to "Virtual Gamepad GBA". And finally, tap OK below. 
 
+### Increase performance
+In left hamburger menu, choose Settings, and change Box64 preset to "Performance".
+
+### Some suggestions
+You may change your on screen keyboard to float mode, so the matchmaking code text box will not be covered by keyboard. 
+
+Unfortunately, you can't copy and paste matchmaking code, so you'll have to input manually. We recommend you use as easy as possible matchmaking code.
+
+You can easily Exit Trill from Settings menu.
+
 Now you're ready for Netbattle on the go.
 
