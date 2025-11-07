@@ -59,5 +59,5 @@ Unfortunately, you can't copy and paste matchmaking code, so you'll have to inpu
 
 You can easily Exit Trill from Settings menu.
 
-Now you're ready for Netbattle on the go.
+Now you're ready for Netbattle on the go. To run Trill next time, simply open Winlator, and open Trill from Shortcuts.
 
