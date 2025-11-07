@@ -31,9 +31,9 @@ You may place them to a separated subdirectory for better management. If you hav
 ### Install Winlator and create container
 You can download latest Winlator from here: https://github.com/brunodev85/winlator/releases
 
-When creating Container, you can adjust the screen resolution according to the spec of your device. Ideally the height should be divisible by 160, such as 854x480, 1920x1080, 2560x1440. During first run, we do not recommend you use extremely high resolution especially when you're doing it on a phone - you can change it to higher resolution later.
+When creating Container, you can adjust the screen resolution according to the spec of your device. Ideally the height should be divisible by 160, such as 854x480, 1920x1080, 2560x1440. During first run, we do not recommend you use extremely high resolution especially when you're doing it on a phone - you can change it to higher resolution later. If you're not sure, choose 854x480.
 
-However, you'll need to change Graphics Driver according to your device's processor. Sometimes the default Vortek (Universal) doesn't work, and in this case you'll have to change the Graphics Driver. If your device has Qualcomm processor, choose "Turnip (Adreno)". Otherwise, choose "VirGL (Universal)", but it may not work reliably.
+However, you'll need to change Graphics Driver according to your device's processor. Sometimes the default Vortek (Universal) doesn't work, and in this case you'll have to change the Graphics Driver. If your device has Qualcomm processor, choose "Turnip (Adreno)". Otherwise, choose "VirGL (Universal)". When using VirGL, you cannot run Trill at full screen mode or it will randomly 
 
 ### Install Trill
 In case you haven't used Winlator - the entire screen is a huge touchpad. Use your finger swipe the screen for moving the mouse, and double tap Drive D, then open the Trill installer you downloaded before by double tapping on it. Once Trill installed, it will show Welcome Screen when you have Graphics Driver correctly configured.
