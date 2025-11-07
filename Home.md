@@ -8,6 +8,7 @@ For now, I have tested this unofficial fork on following devices:
 3. [[32-bit x86 PC]], and [[Windows 7]]
 4. [[Anbernic H700 series]] (e.g. RG35XX SP, RG34XX)
 5. [[Windows on ARM64 devices]]
+6. [[Android ARM64 devices]]
 
 You can click on links above to get started.
 
