@@ -44,9 +44,10 @@ Then, you can change Trill's language, and define a name by tap back (or swipe f
 If Trill crashes immediately, please exit container and change Graphics Driver, then try to run again.
 
 ### Configure touch controller
-You can download pre-configured file from here: https://raw.githubusercontent.com/HikariCalyx/tango-matchmaking-server/main/Virtual%20Gamepad.icp
+You can download pre-configured file from here: https://raw.githubusercontent.com/HikariCalyx/tango-matchmaking-server/main/Virtual%20Gamepad%20GBA.icp
 Then, head to Input Controls from left hamburger menu, tap Import Profile - Open File, and choose the icp file you downloaded.
 
-When you have it properly imported, head to Shortcuts from left hamburger menu, tap the 3 dots under Trill icon, choose "Settings", swipe to "ADVANCED", and change the Profile to "Virtual Gamepad". And finally, tap OK below. 
+When you have it properly imported, head to Shortcuts from left hamburger menu, tap the 3 dots under Trill icon, choose "Settings", swipe to "ADVANCED", and change the Profile to "Virtual Gamepad GBA". And finally, tap OK below. 
 
 Now you're ready for Netbattle on the go.
+
