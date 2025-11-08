@@ -3,14 +3,16 @@ This section introduces how to run Trill on Android devices with Winlator.
 We're looking for experienced developers for porting this app to native APK. For now, you'll have to utilize Winlator for running Trill.
 
 ## Prerequisites
-Your Android device needs to have ARM64 support (arm32-binder64, i.e. 32-bit OS on 64-bit processor cannot be used) and as powerful enough as possible, otherwise Trill will not run, or the game will run slowly. As of writing, it's tested on following devices:
-- Motorola edge 60 pro (Android 16, with MediaTek Dimensity 8350 Extreme), Vortek (Universal)
-- Redmi K20 Pro / Xiaomi 9T Pro (Android 15, with Qualcomm Snapdragon 855), Turnip (Adreno)
-- Nokia X100 (Android 11, with Qualcomm Snapdragon 480), Turnip (Adreno)
-- AllDoCube iPlay 20 T1011 (Android 10, with Unisoc SC9863A), VirGL (Universal)
-- Lenovo Tab M10 Plus TB125FU (Android 13, with MediaTek Helio G80), VirGL (Universal)
+Your Android device needs to have ARM64 support (arm32-binder64, i.e. 32-bit OS on 64-bit processor cannot be used) and as powerful enough as possible, otherwise Trill will not run, or the game will run slowly. 
+
+Test List: https://docs.google.com/spreadsheets/d/1ZeJMNzKZnoBtXrRJ3US6097IrGXaLHnL2Fe0xrEiyC0/edit?usp=sharing
 
 Chromebooks may work, but we strongly recommend you use Linux version instead.
+
+Additionally, avoid using Huawei Devices that meets any of following conditions:
+- Equipped with HiSilicon Kirin processor
+- Has Droitong (卓易通) app preinstalled
+- HarmonyOS 6 or newer, also known as HarmonyOS NEXT
 
 ## Get Started
 
