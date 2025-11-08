@@ -55,7 +55,7 @@ Then, head to Input Controls from left hamburger menu, tap Import Profile - Open
 When you have it properly imported, head to Shortcuts from left hamburger menu, tap the 3 dots under Trill icon, choose "Settings", swipe to "ADVANCED", and change the Profile to "Virtual Gamepad GBA". And finally, tap OK below. 
 
 ### Configure your own Gamepad
-You can use any controller that can be connected to your Android device.
+You can use any controller that can be connected to your Android device. Skip this section if you don't have one.
 
 Once connected, head to Input Controls from left hamburger menu, tap the Add (+) button on the right to create a new profile, and give it a fancy name.
 
