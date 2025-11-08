@@ -5,14 +5,14 @@ We're looking for experienced developers for porting this app to native APK. For
 ## Prerequisites
 Your Android device needs to have ARM64 support (arm32-binder64, i.e. 32-bit OS on 64-bit processor cannot be used) and as powerful enough as possible, otherwise Trill will not run, or the game will run slowly. 
 
-Test List: https://docs.google.com/spreadsheets/d/1ZeJMNzKZnoBtXrRJ3US6097IrGXaLHnL2Fe0xrEiyC0/edit?usp=sharing
-
 Chromebooks may work, but we strongly recommend you use Linux version instead.
 
 Additionally, avoid using Huawei Devices that meets any of following conditions:
 - Equipped with HiSilicon Kirin processor
 - Has Droitong (卓易通) app preinstalled
 - HarmonyOS 6 or newer, also known as HarmonyOS NEXT
+
+Test List: https://docs.google.com/spreadsheets/d/1ZeJMNzKZnoBtXrRJ3US6097IrGXaLHnL2Fe0xrEiyC0/edit?usp=sharing
 
 ## Get Started
 
@@ -108,3 +108,6 @@ You can easily Exit Trill from Settings menu.
 
 Now you're ready for Netbattle on the go. To run Trill next time, simply open Winlator, and open Trill from Shortcuts.
 
+### Is that working?
+
+Please take time and write down your experience in Survey Form if you're willing to: https://forms.gle/fKej6VSM3wQjomgu9
