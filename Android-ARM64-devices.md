@@ -71,6 +71,7 @@ Next, tap your own Gamepad listed below, and do key mapping as follows. To do th
 | L-Joystick Down     | Keyboard | DOWN            |
 | L-Joystick Left     | Keyboard | LEFT            |
 | L-Joystick Right    | Keyboard | RIGHT           |
+| L-Joystick Press    | Keyboard | ESC             |
 | A (Nintendo Layout) | Keyboard | Z               |
 | B (Nintendo Layout) | Keyboard | X               |
 | X (Nintendo Layout) | Keyboard | Z               |
@@ -91,7 +92,8 @@ Next, tap your own Gamepad listed below, and do key mapping as follows. To do th
 | OPTIONS (PS Layout)   | Keyboard | ENTER           |
 | L1 / LB / SL        | Keyboard | A               |
 | R1 / RB / SR        | Keyboard | S               |
-| R2 / RT             | Keyboard | ESC             |
+| L2 / LT             | Keyboard | A               |
+| R2 / RT             | Keyboard | S               |
 
 When you have it properly configured, head to Shortcuts from left hamburger menu, tap the 3 dots under Trill icon, choose "Settings", swipe to "ADVANCED", and change the Profile to what you just configured. And finally, tap OK below. 
 
