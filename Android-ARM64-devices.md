@@ -93,6 +93,8 @@ Next, tap your own Gamepad listed below, and do key mapping as follows. To do th
 | R1 / RB / SR        | Keyboard | S               |
 | R2 / RT             | Keyboard | ESC             |
 
+When you have it properly configured, head to Shortcuts from left hamburger menu, tap the 3 dots under Trill icon, choose "Settings", swipe to "ADVANCED", and change the Profile to what you just configured. And finally, tap OK below. 
+
 ### Some suggestions
 You may change your on screen keyboard to float mode, so the matchmaking code text box will not be covered by keyboard. 
 
