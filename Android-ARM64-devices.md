@@ -47,10 +47,51 @@ Then, you can change Trill's language, and define a name by tap back (or swipe f
 If Trill crashes immediately, or shows black screen, please exit container and change Graphics Driver, then try to run again.
 
 ### Configure touch controller
+If you prefer your own gamepad, see below.
+
 You can download pre-configured file from here: https://raw.githubusercontent.com/HikariCalyx/tango-matchmaking-server/main/Virtual%20Gamepad%20GBA.icp
 Then, head to Input Controls from left hamburger menu, tap Import Profile - Open File, and choose the icp file you downloaded.
 
 When you have it properly imported, head to Shortcuts from left hamburger menu, tap the 3 dots under Trill icon, choose "Settings", swipe to "ADVANCED", and change the Profile to "Virtual Gamepad GBA". And finally, tap OK below. 
+
+### Configure your own Gamepad
+You can use any controller that can be connected to your Android device.
+
+Once connected, head to Input Controls from left hamburger menu, tap the Add (+) button on the right to create a new profile, and give it a fancy name.
+
+Next, tap your own Gamepad listed below, and do key mapping as follows. To do that, press one button on your gamepad, and choose where it should be mapped to. My suggestion is:
+
+| Gamepad Button      | Location | Mapped Function |
+|---------------------|----------|-----------------|
+| D-Pad Up            | Keyboard | UP              |
+| D-Pad Down          | Keyboard | DOWN            |
+| D-Pad Left          | Keyboard | LEFT            |
+| D-Pad Right         | Keyboard | RIGHT           |
+| L-Joystick Up       | Keyboard | UP              |
+| L-Joystick Down     | Keyboard | DOWN            |
+| L-Joystick Left     | Keyboard | LEFT            |
+| L-Joystick Right    | Keyboard | RIGHT           |
+| A (Nintendo Layout) | Keyboard | Z               |
+| B (Nintendo Layout) | Keyboard | X               |
+| X (Nintendo Layout) | Keyboard | Z               |
+| Y (Nintendo Layout) | Keyboard | X               |
+| A (Xbox Layout)     | Keyboard | X               |
+| B (Xbox Layout)     | Keyboard | Z               |
+| X (Xbox Layout)     | Keyboard | X               |
+| Y (Xbox Layout)     | Keyboard | Z               |
+| Circle (PS Layout)  | Keyboard | Z               |
+| Cross (PS Layout)   | Keyboard | X               |
+| Triangle (PS Layout) | Keyboard | Z               |
+| Square (PS Layout) | Keyboard | X               |
+| SELECT / - (Nintendo Layout) | Keyboard | SPACE           |
+| START / + (Nintendo Layout)   | Keyboard | ENTER           |
+| BACK (Xbox Layout) | Keyboard | SPACE           |
+| MENU (Xbox Layout)   | Keyboard | ENTER           |
+| SHARE (PS Layout) | Keyboard | SPACE           |
+| OPTIONS (PS Layout)   | Keyboard | ENTER           |
+| L1 / LB / SL        | Keyboard | A               |
+| R1 / RB / SR        | Keyboard | S               |
+| R2 / RT             | Keyboard | ESC             |
 
 ### Some suggestions
 You may change your on screen keyboard to float mode, so the matchmaking code text box will not be covered by keyboard. 
