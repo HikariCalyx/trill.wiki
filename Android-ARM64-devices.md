@@ -44,8 +44,6 @@ However, you'll need to change Graphics Driver according to your device's proces
 ### Install Trill
 In case you haven't used Winlator - the entire screen is a huge touchpad. Use your finger swipe the screen for moving the mouse, and double tap Drive D, then open the Trill installer you downloaded before by double tapping on it. Once Trill installed, it will show Welcome Screen when you have Graphics Driver correctly configured.
 
-It will automatically extract roms.7z you have placed at same location as Trill installer.
-
 Then, you can change Trill's language, and define a name by tap back (or swipe from edge if you're using gestured navigation), and get virtual keyboard to input name.
 
 If Trill crashes immediately, or shows black screen, please exit container and change Graphics Driver, then try to run again.
