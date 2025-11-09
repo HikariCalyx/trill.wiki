@@ -33,6 +33,8 @@ If you'd like to import patches repository from your existing Tango/Trill instal
 ### Install Winlator and create container
 You can download latest Winlator from here: https://github.com/brunodev85/winlator/releases
 
+As of November 9, 2025, please use the "v11.0-beta" release.
+
 Before you create Container, head over to left hamburger menu, choose Settings, and change Box64 preset to "Performance".
 
 When creating Container, you can adjust the screen resolution according to the spec of your device. Ideally the height should be divisible by 160, including: 854x480, 1280x800, 1920x1080, 2560x1440. During first run, we do not recommend you use extremely high resolution especially when you're doing it on a phone - you can change it to higher resolution later. If you're not sure, choose 854x480.
