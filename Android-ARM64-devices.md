@@ -42,7 +42,7 @@ When creating Container, you can adjust the screen resolution according to the s
 However, you'll need to change Graphics Driver according to your device's processor. Sometimes the default Vortek (Universal) doesn't work, and in this case you'll have to change the Graphics Driver. If your device has Qualcomm processor, choose "Turnip (Adreno)". Otherwise, choose "VirGL (Universal)". When using VirGL, you cannot run Trill at full screen mode or it will randomly show black screen.
 
 ### Install Trill
-In case you haven't used Winlator - the entire screen is a huge touchpad. Use your finger swipe the screen for moving the mouse, and double tap Drive D, then open the Trill installer you downloaded before by double tapping on it. Once Trill installed, it will show Welcome Screen when you have Graphics Driver correctly configured.
+In case you haven't used Winlator - the entire screen is a huge touchpad. Use your finger swipe the screen for moving the mouse, and double tap Drive D, then open the Trill installer you downloaded before by double tapping on it. During installation, it will automatically import roms.7z and patches.7z you have previously placed. Once Trill installed, it will show Welcome Screen when you have Graphics Driver correctly configured.
 
 Then, you can change Trill's language, and define a name by tap back (or swipe from edge if you're using gestured navigation), and get virtual keyboard to input name.
 
