@@ -48,6 +48,8 @@ Then, you can change Trill's language, and define a name by tap back (or swipe f
 
 If Trill crashes immediately, or shows black screen, please exit container and change Graphics Driver, then try to run again.
 
+You may want to adjust UI scaling to higher percentage, and adjust it to full screen mode.
+
 ### Configure touch controller
 If you prefer your own gamepad, see below.
 
