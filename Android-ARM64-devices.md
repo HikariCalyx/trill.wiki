@@ -28,9 +28,7 @@ Make sure it's downloaded to Download directory of your device's storage. (a.k.a
 
 Please use 7-Zip or it's fork (we recommend NanaZip) to pack obtained ROM images into roms.7z, and copy the packed roms.7z to Download directory of your device's storage. (a.k.a. `/storage/emulated/0/Download/`) Make sure it's placed at same directory as Trill installer.
 
-If you'd like to import patches repository from your existing Tango/Trill installation, simply pack all directories under patches directory of "Documents/Tango/patches" or "Documents/Trill/patches" into patches.7z, and place it at same directory as Trill installer.
-
-You may place them to a separated subdirectory for better management. If you have preconfigured save data, copy them to same location as well.
+If you'd like to import patches repository from your existing Tango/Trill installation, simply pack all directories under patches directory of "Documents/Tango/patches" or "Documents/Trill/patches" into patches.7z, and place it at same directory as Trill installer. Alternately, you can download patches.7z from here: https://github.com/HikariCalyx/TrillPatches/releases/latest
 
 ### Install Winlator and create container
 You can download latest Winlator from here: https://github.com/brunodev85/winlator/releases
