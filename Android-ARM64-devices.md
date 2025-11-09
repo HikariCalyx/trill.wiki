@@ -26,7 +26,7 @@ Make sure it's downloaded to Download directory of your device's storage. (a.k.a
 
 [To learn how to obtain ROM image, see here.](https://github.com/HikariCalyx/trill/wiki/How-to-get-game-ROM-images-legally)
 
-Make sure they're copied to Download directory of your device's storage. (a.k.a. `/storage/emulated/0/Download/`)
+Please use 7-Zip or it's fork (we recommend NanaZip) to pack them into roms.7z, and copy the packed roms.7z to Download directory of your device's storage. (a.k.a. `/storage/emulated/0/Download/`)
 
 You may place them to a separated subdirectory for better management. If you have preconfigured save data, copy them to same location as well.
 
@@ -42,7 +42,7 @@ However, you'll need to change Graphics Driver according to your device's proces
 ### Install Trill
 In case you haven't used Winlator - the entire screen is a huge touchpad. Use your finger swipe the screen for moving the mouse, and double tap Drive D, then open the Trill installer you downloaded before by double tapping on it. Once Trill installed, it will show Welcome Screen when you have Graphics Driver correctly configured.
 
-You can copy GBA rom images and your save data in Welcome screen from Drive D to container's Documents/Trill/roms and Documents/Trill/saves directory.
+It will automatically extract roms.7z you have placed at same location as Trill installer.
 
 Then, you can change Trill's language, and define a name by tap back (or swipe from edge if you're using gestured navigation), and get virtual keyboard to input name.
 
