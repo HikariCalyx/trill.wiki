@@ -33,7 +33,7 @@ If you'd like to import patches repository from your existing Tango/Trill instal
 ### Install Winlator and create container
 You can download latest Winlator from here: https://github.com/brunodev85/winlator/releases
 
-As of November 9, 2025, please use the "v11.0-beta" release.
+As of November 9, 2025, please use the "v11.0.0" release.
 
 Before you create Container, head over to left hamburger menu, choose Settings, and change Box64 preset to "Performance".
 
