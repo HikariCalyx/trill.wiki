@@ -11,6 +11,7 @@ Additionally, avoid using Huawei Devices that meets any of following conditions:
 - Equipped with HiSilicon Kirin processor
 - Has Droitong (卓易通) app preinstalled
 - HarmonyOS 6 or newer, also known as HarmonyOS NEXT
+However, if your Huawei device has Qualcomm Snapdragon processor, it can be safely used even if it runs HarmonyOS.
 
 Test List: https://docs.google.com/spreadsheets/d/1ZeJMNzKZnoBtXrRJ3US6097IrGXaLHnL2Fe0xrEiyC0/edit?usp=sharing
 
