@@ -38,7 +38,7 @@ reboot
 ```
 6. Connect to console via SSH again after reboot.
 7. Transfer trill-aarch64-linux.AppImage to "root" directory via SFTP or any method you prefer, then grant execute permission on it.
-https://github.com/HikariCalyx/trill/releases/download/latest/trill-aarch64-linux.AppImage
+https://github.com/HikariCalyx/trill/releases/download/v4.2.5/trill-aarch64-linux.AppImage
 ```
 # Assuming it's placed at "root" directory
 chmod +x /root/trill-aarch64-linux.AppImage
