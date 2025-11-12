@@ -9,7 +9,7 @@ Chromebooks may work, but we strongly recommend you use Linux version instead.
 
 CPU references:
 
-Oldest Qualcomm Processor you can use for guaranteed performance (i.e. has Adreno 6xx or more advanced GPU): 
+Oldest Qualcomm Processor you can use for guaranteed experience (i.e. has Adreno 6xx or more advanced GPU): 
 - Snapdragon 4-series: 460/662
 - Snapdragon 6-series: 665
 - Snapdragon 7-series: 710
