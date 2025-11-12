@@ -10,8 +10,8 @@ Chromebooks may work, but we strongly recommend you use Linux version instead.
 ### Hardware Requirements
 
 These are oldest Qualcomm Processor you can use for guaranteed experience (i.e. has Adreno 6xx or more advanced GPU): 
-- Snapdragon 4-series: 460/662
-- Snapdragon 6-series: 665
+- Snapdragon 4-series: 460
+- Snapdragon 6-series: 662
 - Snapdragon 7-series: 710
 - Snapdragon 8-series: 845
 
