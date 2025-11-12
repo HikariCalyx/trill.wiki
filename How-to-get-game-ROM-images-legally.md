@@ -46,6 +46,8 @@ For extracting ROM images, please use 7-Zip or it's fork ([we recommend NanaZip]
 ~/Documents/Trill/roms/
 ```
 
+Or, you can just pack them into roms.7z for later use.
+
 4. Now enjoy the NetBattle.
 
 ## Extract from Nintendo Switch copy
