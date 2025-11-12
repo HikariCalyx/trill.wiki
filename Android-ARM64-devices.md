@@ -9,11 +9,13 @@ Chromebooks may work, but we strongly recommend you use Linux version instead.
 
 ### Hardware Requirements
 
-Oldest Qualcomm Processor you can use for guaranteed experience (i.e. has Adreno 6xx or more advanced GPU): 
+These are oldest Qualcomm Processor you can use for guaranteed experience (i.e. has Adreno 6xx or more advanced GPU): 
 - Snapdragon 4-series: 460/662
 - Snapdragon 6-series: 665
 - Snapdragon 7-series: 710
 - Snapdragon 8-series: 845
+
+Anything newer than these will have better performance.
 
 Additionally, avoid using Huawei Devices that meets any of following conditions:
 - Equipped with HiSilicon Kirin processor
