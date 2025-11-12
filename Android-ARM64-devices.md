@@ -7,7 +7,7 @@ Your Android device needs to have ARM64 support (arm32-binder64, i.e. 32-bit OS 
 
 Chromebooks may work, but we strongly recommend you use Linux version instead.
 
-CPU references:
+### Hardware Requirements
 
 Oldest Qualcomm Processor you can use for guaranteed experience (i.e. has Adreno 6xx or more advanced GPU): 
 - Snapdragon 4-series: 460/662
