@@ -113,6 +113,14 @@ Next, tap your own Gamepad listed below, and do key mapping as follows. To do th
 
 When you have it properly configured, head to Shortcuts from left hamburger menu, tap the 3 dots under Trill icon, choose "Settings", swipe to "ADVANCED", and change the Profile to what you just configured. And finally, tap OK below. 
 
+### Known issues in VirGL
+1. The UI always become into black screen and unable to operate.
+We recommend you not to toggle the UI to fullscreen, so you can always refresh the UI by maximize or restore the window.
+Additionally, if a save data is loaded, the UI will not become black screen easily unless you review your replay.
+
+2. The UI and game looks overexposure.
+- In Trill interface, press "Back" on your Android Device, head to "Screen Effect", and toggle "Gamma" to lowest (0.50). It will greatly enhance the 
+
 ### Some suggestions
 You may change your on screen keyboard to float mode, so the matchmaking code text box will not be covered by keyboard. 
 
