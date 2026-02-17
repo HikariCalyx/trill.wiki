@@ -130,6 +130,14 @@ You can easily Exit Trill from Settings menu.
 
 Now you're ready for Netbattle on the go. To run Trill next time, simply open Winlator, and open Trill from Shortcuts.
 
+### Want to play PoN/LoN PC port?
+
+The PoN PC port can be downloaded here: https://github.com/StraDaMa/PoN_PC
+
+You'll need to change these 2 additional options:
+* DX Wrapper: VKD3D. DXVK will cause black screen.
+* Turn on Force Fullscreen after you create shortcut in container.
+
 ### Is that working?
 
 Please take time and write down your experience in Survey Form if you're willing to: https://forms.gle/fKej6VSM3wQjomgu9
