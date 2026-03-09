@@ -4,7 +4,7 @@ This page covers how to build Trill for other special platforms.
 1.91.0
 
 ## Ubuntu 18.04
-You should install Ubuntu 18.04 with the same architecture as target device. For example, if you want to build Trill running on Ubuntu 18.04, you'll need to install Ubuntu Server 18.04 on an ARM64 target, like Raspberry Pi. 
+You should install Ubuntu 18.04 with the same architecture as target device. For example, if you want to build Trill running on Ubuntu 18.04 for [[Nintendo Switch]], you'll need to install Ubuntu Server 18.04 on an ARM64 target, like Raspberry Pi. 
 
 You can also use UTM on Apple Silicon based Mac computer for better build performance, but only serial port can be used for interacting with OS. Only choose "OpenSSH Server".
 
