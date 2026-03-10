@@ -2,7 +2,7 @@ Since Valve doesn't provide either Steam or SteamCMD on Linux ARM platforms, it'
 
 The easiest way of getting game ROM images legally is, extract from Mega Man Battle Network Legacy Collection copy you purchased on Steam. However, getting ROM image for _Rockman EXE 4.5 - Real Operation_ requires you to dump your legally owned game cartridge, which is not covered here.
 
-## Extract from Steam copy
+## Extract from Steam copy (Recommended)
 1. [Buy and download this game](https://store.steampowered.com/sub/821963/) on a platform that supported by Steam. If you're not using Windows, you may need to enable Proton in game preferences to allow the game being downloaded.
 > If you don't have any computer, but has [one elligible Android device](https://github.com/HikariCalyx/trill/wiki/Android-ARM64-devices), you may want to use [Steamlator](https://github.com/slaker222/Steamlator/).
 2. Browse to where you have game downloaded. We assume you're using Windows, by default it should be placed at following directories:
@@ -56,7 +56,7 @@ For this you must use a homebrew-enabled Nintendo Switch, i.e. the Switch needs 
 
 > Don't worry, doing this WILL NOT get your Nintendo Switch banned. 
 
-1. If you're using eShop digital download, make sure the game is already purchased and downloaded on your homebrew-enabled Nintendo Switch. If you're using physical cartridge copy, please insert it to your homebrew-enabled Nintendo Switch. Using game copies obtained from sources other than forementioned sources are considered piracy, which is not condoned by Trill.
+1. If you're using eShop digital download, make sure the game is already purchased and downloaded on your homebrew-enabled Nintendo Switch. If you're using physical cartridge copy, please insert it to your homebrew-enabled Nintendo Switch. Using Nintendo Switch copies obtained from sources other than forementioned sources are considered piracy, which is not condoned by Trill.
 2. Download [nxdt_rw_poc.nro](https://github.com/DarkMatterCore/nxdumptool/releases/tag/rewrite-prerelease ) and copy it into "switch" folder of SD card. Then, dump Switch keys.
 3. Please use title takeover mode to open any game you have installed. By default you should open the game, and hold [RB] button before loading screen appears.
 4. Homebrew menu should appear right after loading screen ends. You can now release [RB] button and open nxdt_rw_poc here.
@@ -113,5 +113,5 @@ Note the game name inside of the directory name may be displayed differently in 
 
 ## FAQ
 
-- Q1: Can I just use the backup from my game cartridge?
+- Q1: Can I just use the backup from my game cartridge or previously released Wii U VC version?
     - A1: Yes, but you may want to patch them with patches provided here if they cannot be recognized by Tango/Trill: https://github.com/tangobattle/rom-patches
