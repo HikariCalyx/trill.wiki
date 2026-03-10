@@ -60,5 +60,10 @@ You can copy obtained ROM images to `~/Documents/Trill/roms`.
 ## Known issues
 These issues are specific to Nintendo Switch 2017 Erista variant. We're not sure if they can be reproduced on Mariko variants.
 - On Ubuntu 18.04, if you make Trill running on fullscreen, turning on on screen keyboard, or toggle volume will cause Trill freeze then crashes itself. It's not recommended to run Trill on fullscreen. If you have to for any reason (like, running on Switch OLED to prevent burn in), then you should adjust volume before playing.
+As workaround, you can suppress Notifications with following command:
+```bash
+sudo mv /usr/share/dbus-1/services/org.freedesktop.Notifications.service \
+        /usr/share/dbus-1/services/org.freedesktop.Notifications.service.disabled
+```
 - On Ubuntu 22.04 GNOME, making Trill running on fullscreen will cause Trill becoming unresponsive. To revert it, tap "Fullscreen" checkbox again. This issue doesn't exist in Kubuntu 24.04 build.
 - On Ubuntu 22.04 or newer, the framerate is significantly lower than running on Ubuntu 18.04, due to Ubuntu 18.04 is the only version that supports GPU acceleration on Nintendo Switch.
