@@ -90,16 +90,16 @@ Next, tap your own Gamepad listed below, and do key mapping as follows. To do th
 | L-Joystick Press    | Keyboard | ESC             |
 | A (Nintendo Layout) | Keyboard | Z               |
 | B (Nintendo Layout) | Keyboard | X               |
-| X (Nintendo Layout) | Keyboard | Z               |
-| Y (Nintendo Layout) | Keyboard | X               |
+| X (Nintendo Layout) | Keyboard | X               |
+| Y (Nintendo Layout) | Keyboard | Z               |
 | A (Xbox Layout)     | Keyboard | X               |
 | B (Xbox Layout)     | Keyboard | Z               |
-| X (Xbox Layout)     | Keyboard | X               |
-| Y (Xbox Layout)     | Keyboard | Z               |
+| X (Xbox Layout)     | Keyboard | Z               |
+| Y (Xbox Layout)     | Keyboard | X               |
 | Circle (PS Layout)  | Keyboard | Z               |
 | Cross (PS Layout)   | Keyboard | X               |
-| Triangle (PS Layout) | Keyboard | Z               |
-| Square (PS Layout) | Keyboard | X               |
+| Triangle (PS Layout) | Keyboard | X               |
+| Square (PS Layout) | Keyboard | Z               |
 | SELECT / - (Nintendo Layout) | Keyboard | SPACE           |
 | START / + (Nintendo Layout)   | Keyboard | ENTER           |
 | BACK (Xbox Layout) | Keyboard | SPACE           |
