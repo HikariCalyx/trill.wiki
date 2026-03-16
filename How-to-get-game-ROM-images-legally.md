@@ -10,7 +10,7 @@ The easiest way of getting game ROM images legally is, extract from Mega Man Bat
 2. Download mmbn-srl-extractor from here, and run it:
 https://github.com/HikariCalyx/MMBN_Rom_Extractor/releases/latest
 
-Soon it will generate roms.7z for later use.
+Soon it will generate roms.7z at the directory where you run it (in case you run it from Command Prompt) for later use.
 
 ### Manual Method
 1. [Buy and download this game](https://store.steampowered.com/sub/821963/) on a platform that supported by Steam. If you're not using Windows, you may need to enable Proton in game preferences to allow the game being downloaded.
