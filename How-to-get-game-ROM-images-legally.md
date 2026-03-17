@@ -5,7 +5,7 @@ The easiest way of getting game ROM images legally is, extract from Mega Man Bat
 ## Extract from Steam copy (Recommended)
 ### Quick Method
 1. [Buy and download this game](https://store.steampowered.com/sub/821963/) on a platform that supported by Steam. If you're not using Windows, you may need to enable Proton in game preferences to allow the game being downloaded.
-> If you don't have any computer, but has [one elligible Android device](https://github.com/HikariCalyx/trill/wiki/Android-ARM64-devices), you may want to use [Steamlator](https://github.com/slaker222/Steamlator/).
+> If you don't have any computer, but has [one elligible Android device](https://github.com/HikariCalyx/trill/wiki/Android-ARM64-devices), you may want to use our [[Bootstrapper]].
 
 2. Download mmbn-srl-extractor from here, and run it:
 https://github.com/HikariCalyx/MMBN_Rom_Extractor/releases/latest
