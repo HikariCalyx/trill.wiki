@@ -9,10 +9,10 @@ This method is recommended for newcomers. [We assume you already installed Winla
 1. Download the Bootstrapper from here: https://github.com/HikariCalyx/BNLC_Bootstrapper/releases/latest
 
 2. Open the Winlator container, and open BNLC_Bootstrapper.exe.
-<img width="2712" height="1220" alt="image" src="https://github.com/user-attachments/assets/d0b47bfd-942d-4480-8e5b-65cede8dd91f" />
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/d0b47bfd-942d-4480-8e5b-65cede8dd91f" />
 
 3. At this point, we strongly recommend you use Split mode and run Steam Mobile App at same time - if your Steam Mobile App is installed on the same device with Winlator running.
-<img width="1220" height="2712" alt="image" src="https://github.com/user-attachments/assets/73bf12fe-6cd8-456e-b0c6-e55ede092686" />
+<img width="540" height="960" alt="image" src="https://github.com/user-attachments/assets/73bf12fe-6cd8-456e-b0c6-e55ede092686" />
 
 4. Input your Steam username and password inside of the Bootstrapper, and click "Install" button.
 
