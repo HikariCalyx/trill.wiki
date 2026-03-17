@@ -14,7 +14,6 @@ Soon it will generate roms.7z at the directory where you run it (in case you run
 
 ### Manual Method
 1. [Buy and download this game](https://store.steampowered.com/sub/821963/) on a platform that supported by Steam. If you're not using Windows, you may need to enable Proton in game preferences to allow the game being downloaded.
-> If you don't have any computer, but has [one elligible Android device](https://github.com/HikariCalyx/trill/wiki/Android-ARM64-devices), you may want to use [Steamlator](https://github.com/slaker222/Steamlator/).
 2. Browse to where you have game downloaded. We assume you're using Windows, by default it should be placed at following directories:
 
 ```
