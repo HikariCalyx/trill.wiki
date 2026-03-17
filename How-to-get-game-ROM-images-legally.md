@@ -65,10 +65,33 @@ Or, you can just pack them into roms.7z for later use.
 For this you must use a homebrew-enabled Nintendo Switch, i.e. the Switch needs to have [Atmosphere](https://github.com/Atmosphere-NX/Atmosphere/) SysMMC CFW running. How to enable homebrew on Nintendo Switch is not covered here.
 
 > Don't worry, doing this WILL NOT get your Nintendo Switch banned. 
+### Quick Method
+1. If you're using eShop digital download, make sure the game is already purchased and downloaded on your homebrew-enabled Nintendo Switch. If you're using physical cartridge copy, please insert it to your homebrew-enabled Nintendo Switch. Using Nintendo Switch copies obtained from sources other than forementioned sources are considered piracy, which is not condoned by Trill.
+
+2. Download [bnlc_rom_extractor.nro](https://github.com/HikariCalyx/MMBN_Rom_Extractor/releases/latest) and copy it into "switch" folder of SD card.
+
+3. Please use title takeover mode to open either Volume 1 or Volume 2. By default you should open the game, and hold [R] button before loading screen appears.
+
+4. In Homebrew Menu, choose "Trill's BNLC ROM Extractor".
+
+5. Wait 20 seconds.
+
+6. Soon you'll see message like this. Then repeat the procedure on another volume.
+
+7. All extracted ROM images are now placed at trill_roms directory of SD card.
+
+8. Copy your extracted ROM images to Trill user directory, by default it should be:
+```
+~/Documents/Trill/roms/
+```
+
+9. Now enjoy the NetBattle.
+
+### Manual Method
 
 1. If you're using eShop digital download, make sure the game is already purchased and downloaded on your homebrew-enabled Nintendo Switch. If you're using physical cartridge copy, please insert it to your homebrew-enabled Nintendo Switch. Using Nintendo Switch copies obtained from sources other than forementioned sources are considered piracy, which is not condoned by Trill.
 2. Download [nxdt_rw_poc.nro](https://github.com/DarkMatterCore/nxdumptool/releases/tag/rewrite-prerelease ) and copy it into "switch" folder of SD card. Then, dump Switch keys.
-3. Please use title takeover mode to open any game you have installed. By default you should open the game, and hold [RB] button before loading screen appears.
+3. Please use title takeover mode to open any game you have installed. By default you should open the game, and hold [R] button before loading screen appears.
 4. Homebrew menu should appear right after loading screen ends. You can now release [RB] button and open nxdt_rw_poc here.
 5. Choose "user titles menu", then choose the BNLC games you have installed.
 - In case your console language is configured to Japanese where the game name would be displayed totally in gibberish, choose games with following IDs:
@@ -119,7 +142,7 @@ Note the game name inside of the directory name may be displayed differently in 
 ~/Documents/Trill/roms/
 ```
 
-9. Now enjoy the NetBattle.
+11. Now enjoy the NetBattle.
 
 ## FAQ
 
