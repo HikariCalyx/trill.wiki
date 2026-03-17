@@ -73,10 +73,12 @@ For this you must use a homebrew-enabled Nintendo Switch, i.e. the Switch needs 
 3. Please use title takeover mode to open either Volume 1 or Volume 2. By default you should open the game, and hold [R] button before loading screen appears.
 
 4. In Homebrew Menu, choose "Trill's BNLC ROM Extractor".
+![2026031714291300-484D4BEAA82EDC3D0BB0642E43FB91E2](https://github.com/user-attachments/assets/22e77c81-f35b-42f0-a8d4-5de51e6fbd10)
 
 5. Wait 20 seconds.
 
-6. Soon you'll see message like this. Then repeat the procedure on another volume.
+6. Soon you'll see message like this. Press + to Exit the homebrew, press [Home], then [X] to close the Volume you have extracted, then repeat Step 3-5 on another volume.
+![2026031714350500-61A4668F783711AA623A1D35892A88E7](https://github.com/user-attachments/assets/bfce15a8-1cc8-4aa3-a1e4-5eb0e63aa959)
 
 7. All extracted ROM images are now placed at trill_roms directory of SD card.
 
