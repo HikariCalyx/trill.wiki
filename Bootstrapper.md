@@ -5,10 +5,23 @@ I have created a Bootstrapper to allow you download BNLC without a PC in an easi
 > Note: Although the Bootstrapper runs on regular Windows PC, we still recommend you to use official Steam App instead of SteamCMD Bootstrapper.
 
 ## Quick Method
-TBD
+This method is recommended for newcomers. [We assume you already installed Winlator and Trill can show Welcome screen.](https://github.com/HikariCalyx/trill/wiki/Android-ARM64-devices)
+1. Download the Bootstrapper from here: https://github.com/HikariCalyx/BNLC_Bootstrapper/releases/latest
+
+2. Open the Winlator container, and open BNLC_Bootstrapper.exe.
+
+3. At this point, we strongly recommend you use Split mode and run Steam Mobile App at same time - if your Steam Mobile App is installed on the same device with Winlator running.
+
+4. Input your Steam username and password inside of the Bootstrapper, and click "Install" button.
+
+5. Wait a minute to let it update itself, then login to your account. If you have turned on Steam Guard, please grant login request on the Steam Mobile App.
+
+6. Soon it will automatically download BNLC from Steam to your Android device. Once download completes, close both Command Prompt window and Bootstrapper.
+
+7. Trill should be able to detect your BNLC installation now.
 
 ## Manual Method
-This method is for those who don't trust the Bootstrapper. [We assume you already installed Winlator and configured Trill.](https://github.com/HikariCalyx/trill/wiki/Android-ARM64-devices)
+This method is for those who don't trust the Bootstrapper. [We assume you already installed Winlator and Trill can show Welcome screen.](https://github.com/HikariCalyx/trill/wiki/Android-ARM64-devices)
 1. Download SteamCMD for Windows from Valve Software Developers website: https://developer.valvesoftware.com/wiki/SteamCMD
 
 You can choose to download from the web browser on your Android device, then extract the zip package and get the steamcmd.exe. Make sure the extracted SteamCMD is placed at a directory inside of Download directory of your device's internal storage, so the entire Download directory wouldn't be messed up. We assume it's placed at steamcmd directory (`/storage/emulated/0/Download/steamcmd/steamcmd.exe`).
@@ -34,7 +47,7 @@ cd /d D:\steamcmd
 steamcmd +runscript script.txt
 ```
 
-6. Wait a minute to let it download the SteamCMD, then login to your account. If you have turned on Steam Guard, please grant login request on the Steam Mobile App.
+6. Wait a minute to let it update itself, then login to your account. If you have turned on Steam Guard, please grant login request on the Steam Mobile App.
 > If login fails, make sure you have provided correct login credentials.
 
 7. Soon it will automatically download BNLC from Steam to your Android device. Once download completes, it will quit automatically.
