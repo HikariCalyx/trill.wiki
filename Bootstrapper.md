@@ -4,6 +4,8 @@ I have created a Bootstrapper to allow you download BNLC without a PC in an easi
 
 > Note: Although the Bootstrapper runs on regular Windows PC, we still recommend you to use official Steam App instead on regular Windows PC.
 
+Before you use it, [make sure you have bought BNLC on Steam](https://store.steampowered.com/sub/821963/).
+
 ## Quick Method
 This method is recommended for newcomers. [We assume you already installed Winlator and Trill can show Welcome screen.](https://github.com/HikariCalyx/trill/wiki/Android-ARM64-devices)
 1. Download the Bootstrapper from here: https://github.com/HikariCalyx/BNLC_Bootstrapper/releases/latest
