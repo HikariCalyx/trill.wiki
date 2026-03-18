@@ -2,7 +2,7 @@ So your phone can run Trill, but you don't have a PC to download BNLC from Steam
 
 I have created a Bootstrapper to allow you download BNLC without a PC in an easier way.
 
-> Note: Although the Bootstrapper runs on regular Windows PC, we still recommend you to use official Steam App instead of SteamCMD Bootstrapper.
+> Note: Although the Bootstrapper runs on regular Windows PC, we still recommend you to use official Steam App instead on regular Windows PC.
 
 ## Quick Method
 This method is recommended for newcomers. [We assume you already installed Winlator and Trill can show Welcome screen.](https://github.com/HikariCalyx/trill/wiki/Android-ARM64-devices)
