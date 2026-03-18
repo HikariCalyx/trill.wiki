@@ -10,7 +10,7 @@ Before you use it, [make sure you have bought BNLC on Steam](https://store.steam
 This method is recommended for newcomers. [We assume you already installed Winlator and Trill can show Welcome screen.](https://github.com/HikariCalyx/trill/wiki/Android-ARM64-devices)
 1. Download the Bootstrapper from here: https://github.com/HikariCalyx/BNLC_Bootstrapper/releases/latest
 
-2. Open the Winlator container, and open BNLC_Bootstrapper.exe.
+2. Open the Winlator container, and open BNLC_Bootstrapper.exe from Drive D.
 <img width="960" height="460" alt="image" src="https://github.com/user-attachments/assets/d0b47bfd-942d-4480-8e5b-65cede8dd91f" />
 
 3. At this point, we strongly recommend you use Split mode and run Steam Mobile App at same time - if your Steam Mobile App is installed on the same device with Winlator running.
