@@ -23,15 +23,15 @@ We assume you're using amd64 (which should be the most common case). Please exec
 wget https://github.com/HikariCalyx/tango-matchmaking-server/releases/download/v4.0.51/tango-signaling-server_amd64-linux.xz
 xz -d tango-signaling-server_amd64-linux.xz
 chmod +x tango-signaling-server_amd64-linux
-sudo mv tango-signaling-server_amd64-linux /usr/local/sbin/tango-signaling-server
+sudo mv tango-signaling-server_amd64-linux /usr/local/bin/tango-matchmaking-server
 ```
 
 Alternately, you can upload the binary with SFTP to your server instance.
 
 ## Write service configuration file
-Please create a file named `/etc/systemd/system/tango-signaling-server.service` with any of your preferred text editor, for example:
+Please create a file named `/etc/systemd/system/tango-matchmaking-server.service` with any of your preferred text editor, for example:
 ```bash
-sudo nano /etc/systemd/system/tango-signaling-server.service
+sudo nano /etc/systemd/system/tango-matchmaking-server.service
 ```
 
 Here's the content, and edit the commented section according to your preference:
