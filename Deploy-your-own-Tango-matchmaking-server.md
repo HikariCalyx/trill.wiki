@@ -43,8 +43,8 @@ After=network.target
 [Service]
 Type=simple
 ExecStart=/usr/local/bin/tango-matchmaking-server
-StandardOutput=/var/log/tango-matchmaking-server.log
-StandardError=/var/log/tango-matchmaking-server_err.log
+StandardOutput=file:/var/log/tango-matchmaking-server.log
+StandardError=file:/var/log/tango-matchmaking-server_err.log
 
 ## Tango Matchmaking Server configuration
 # Listening Port, uncomment following line for custom Listening port
