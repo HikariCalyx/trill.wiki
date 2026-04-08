@@ -113,6 +113,13 @@ Next, tap your own Gamepad listed below, and do key mapping as follows. To do th
 
 When you have it properly configured, head to Shortcuts from left hamburger menu, tap the 3 dots under Trill icon, choose "Settings", swipe to "ADVANCED", and change the Profile to what you just configured. And finally, tap OK below. 
 
+#### Don't know your controller layout?
+
+- See where "X / Cross" is placed.
+  - Top: Nintendo Layout
+  - Left: Xbox Layout
+  - Down: PS Layout
+
 ### Known issues in VirGL
 1. The UI always become into black screen and unable to operate.
 We recommend you not to toggle the UI to fullscreen, so you can always refresh the UI by maximize or restore the window.
